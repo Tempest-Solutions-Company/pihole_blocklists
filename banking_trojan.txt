@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Banking Trojan
-# Generated: 2026-11-30 03:04:55 UTC
-# Total domains: 12617
+# Generated: 2026-11-30 09:17:48 UTC
+# Total domains: 12618
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -3018,6 +3018,7 @@ cold-grape.com
 cold-guava.com
 cold-kiwi.com
 coldam.com
+colinshope.org
 collabodex.com
 collabtopia.com
 collegeglossary.net
