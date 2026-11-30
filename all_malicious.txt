@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-11-30 15:23:31 UTC
-# Total domains: 1144119
+# Generated: 2026-11-30 22:46:49 UTC
+# Total domains: 1144125
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -64179,20 +64179,25 @@ aafibungo.org
 aafibuseryo.org
 aafidairi.org
 aafidarungan.org
+aafideliserdang.org
 aafidisendobo.org
 aafidokoneida.org
 aafidugunik.org
 aafiekapame.org
+aafiendokisi.org
 aafigayolues.org
 aafigembileme.org
 aafigiko.org
 aafigiwan.org
 aafigolikme.org
 aafigumagame.org
+aafihokolekma.org
+aafihumbanghasundutan.org
 aafiipouwa.org
 aafijambi.org
 aafijerusalem.org
 aafijilekme.org
+aafikalipepe.org
 aafinc.com
 aaflaw.com
 aafm.com
@@ -317067,6 +317072,7 @@ daehwa-misslee.co.kr
 daelis-node.pages.dev
 daelis.de
 daem-gate.granulatetouch.in.net
+daem12138.com
 daemins.cf
 daemon-hill.khudrukmumb1es.in.net
 daemon6-logic.crestfall.in.net

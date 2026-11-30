@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Banking Trojan
-# Generated: 2026-11-30 15:23:31 UTC
-# Total domains: 12618
+# Generated: 2026-11-30 22:46:49 UTC
+# Total domains: 12619
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -3814,6 +3814,7 @@ dactarhome.com
 dadasf.qpon
 dadcpoert.cc
 dadcpoest.com
+daem12138.com
 dafnah.com
 dafom.dev
 dagenhampark.store
