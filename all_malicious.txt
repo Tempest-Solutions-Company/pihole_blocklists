@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-01 00:47:14 UTC
-# Total domains: 1144363
+# Generated: 2026-12-01 04:11:58 UTC
+# Total domains: 1144365
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -424708,6 +424708,7 @@ fira-whatapt.hl.cn
 firamironline.com
 firangiburgers.com
 firangifusion.nz
+firano.site
 firas2003.ddns.net
 firasmiladi-01.github.io
 firassaab.com
@@ -851465,6 +851466,7 @@ raxa.co.bw
 raxaa.from-tx.com
 raxdiscount.com
 raxen3.auroragrat.ru
+raxeni.site
 raxeniy5.ru
 raxisb.com
 raxqxbdgoen.000webhostapp.com
