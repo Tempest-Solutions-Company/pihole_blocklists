@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-02 16:28:31 UTC
-# Total domains: 1146593
+# Generated: 2026-12-02 22:32:57 UTC
+# Total domains: 1146594
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -231119,6 +231119,7 @@ buymacebrand.shop
 buymadefrance.shop
 buymadeincookware.shop
 buymadraspropstore.shop
+buymadura.shop
 buymagic.org
 buymagicafro.shop
 buymagicholz.shop
