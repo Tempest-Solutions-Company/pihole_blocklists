@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Banking Trojan
-# Generated: 2026-12-02 00:28:50 UTC
-# Total domains: 12645
+# Generated: 2026-12-02 04:18:13 UTC
+# Total domains: 12646
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -12391,6 +12391,7 @@ xr94.xyz
 xs14.top
 xseller.com
 xsfinancial.com
+xspringcapital.com
 xthnqp.com
 xtracsolutions.com
 xtrafftrck.net
