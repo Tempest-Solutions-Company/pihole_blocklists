@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Banking Trojan
-# Generated: 2026-12-03 00:33:21 UTC
-# Total domains: 12646
+# Generated: 2026-12-03 03:05:02 UTC
+# Total domains: 12647
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -4837,6 +4837,7 @@ esou.bond
 esowayeoya.biz
 espprofessionalservices.com
 espritbarbecue-fr.com
+esri.ca
 essfollett.com
 essorgurufsogusruo.biz
 estatetaxarchives.com
