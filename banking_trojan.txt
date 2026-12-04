@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Banking Trojan
-# Generated: 2026-12-04 15:14:14 UTC
-# Total domains: 12653
+# Generated: 2026-12-04 21:18:30 UTC
+# Total domains: 12706
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -2025,6 +2025,7 @@ bloomnest.org
 bloomuje.cyou
 bloopondle.com
 blossomsafe.shop
+bloxshade.vip
 blueboxstore.shop
 bluecitymall.com
 bluecubecapital.com
@@ -5510,12 +5511,14 @@ gambinospizza.com
 gambpanda.online
 game.bb
 gameaurora.id
+gamecopier.cc
 gamehost.cc
 gamelis.com
 gamepoint.ae
 gamerang.net
 gameroomsuperstores.com
 games10v.com
+gamesec.live
 gameza.com.br
 gamingfun.me
 ganiirsyadi.com
@@ -8415,7 +8418,19 @@ muid23f14be6327d61b53e9a580b33316055msn.com
 muid270e7d2cdd9967a00f556937dcd566fbmicrosoft.com
 muid3c24f3b392bb68b117f4e55893776987microsoft.com
 multi-user.target
+multiaccsroblox.icu
+multifrost.cfd
+multihub.at
 multimerse.com
+multiplay.at
+multirbx.at
+multirbx.foo
+multirbx.pro
+multirbxaccs.icu
+multiroblox.cc
+multiroblox.net
+multiroblox.xyz
+multirobls.net
 multiva.uk
 multiversewarrior.com
 mundane.co
@@ -8707,6 +8722,7 @@ nnicrosoft.com
 nnu4l.top
 noaignite.co.uk
 noblece-email.com
+nobrob.xyz
 node.media
 nodesign.org
 noformmicrosoft.com
@@ -8908,6 +8924,7 @@ omegaproyectos.com
 omi-dev.com
 omimoveis1.com.br
 ominversity.us
+omnirbx.cc
 omrodee.uk
 omronsafe.shop
 omuckean.uk
@@ -9892,6 +9909,32 @@ rbcroyalbank-homesc.info
 rbcroyalbank-homesd.info
 rbcroyalbank-homese.info
 rblangconsult.com
+rbxcode.info
+rbxdark.cc
+rbxdash.net
+rbxexntesions.com
+rbxextension.com
+rbxflux.icu
+rbxgame.biz
+rbxhub.pro
+rbxlighting.cc
+rbxmod.st
+rbxmulti.at
+rbxmulti.fun
+rbxmulti.guru
+rbxmulti.me
+rbxmultiple.pro
+rbxnexus.com
+rbxnexus.net
+rbxnity.com
+rbxnova.com
+rbxrash.cc
+rbxroblox.net
+rbxshader.com
+rbxss.cc
+rbxswitch.com
+rbxtools.st
+rbxtwice.xyz
 rcarecordslabel.com
 rchobby.pk
 rcmguttersystems.com
@@ -10074,8 +10117,14 @@ roastfiles.info
 roba.store
 robinhoodspacex.com
 robinko.online
+roblocl.pro
+roblots.xyz
+roblox-kit.com
 roblox.com.vu
 roblox.et
+robloxmulti.com
+robloxmulti.pro
+robloxteammate.com
 robobrokerltd.com
 robot-mail.com
 robotcheckily.online
@@ -10085,6 +10134,7 @@ rocketboostfunding.com
 rocketlabusa.ink
 rockitdrywall.com
 rockwood.dental
+rodeep.io
 rodillosciclismo.com
 rojipay.in
 rokomariranna.com
@@ -10096,6 +10146,7 @@ roleadiey.uk
 romancecristao.net.br
 romarian.cc
 romsii.shop
+romulti.at
 roninachain.com
 ronnin-v2.com
 ronnin-v3.com
@@ -10109,6 +10160,7 @@ roraf.com
 rosaebrain.com
 rosemondhills.com
 rosewoodlaminates.com
+roshade.co
 rotoa-upda-lo.com
 roundersonthestrip.com
 roundstransports.com
@@ -12569,6 +12621,7 @@ zcqiyess.vip
 zed-pay.com
 zeddgfd.ru
 zellainformation.com
+zenith.guide
 zenolite.com
 zenrichyourlife.tech
 zeofast.cn
