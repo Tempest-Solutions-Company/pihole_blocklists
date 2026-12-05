@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-05 12:09:39 UTC
-# Total domains: 1148164
+# Generated: 2026-12-05 15:13:53 UTC
+# Total domains: 1148166
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -231369,8 +231369,10 @@ buygpuvps.com
 buygreenstudio.com
 buyguestposts.org
 buyguy.gb.net
+buyhoffmanboots.shop
 buyhydrapak.shop
 buyiceecream.com
+buyiconamsterdam.shop
 buyinformationtech-security.click
 buying.com.item46c.ga
 buyingkindles.com
