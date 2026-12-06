@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-06 15:14:14 UTC
-# Total domains: 1149388
+# Generated: 2026-12-06 21:18:35 UTC
+# Total domains: 1149389
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -84674,6 +84674,7 @@ aeonsodkekdda.xyz
 aeonsofsilence.com
 aeonsro.com
 aeontechnologies.org
+aeonth.com
 aeontty.shop
 aeonuniversal.com
 aeonuser.cyou
