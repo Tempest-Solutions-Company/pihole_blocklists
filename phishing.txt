@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Phishing
-# Generated: 2026-12-07 15:13:48 UTC
-# Total domains: 964518
+# Generated: 2026-12-07 21:18:06 UTC
+# Total domains: 964527
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -178240,6 +178240,7 @@ bmorgan.atozgroup.ir
 bmorgan4229.50-6-171-148.cprapid.com
 bmorris.youdeh.co.za
 bmosecure.co
+bmosecuredlogin.com
 bmoservice-alert.com
 bmosign-inonline.com
 bmoverify.com
@@ -253694,6 +253695,8 @@ copilot-documents.com
 copilot-eal.pages.dev
 copilot-trials.cloudaipartner.com
 copilot.028426.com
+copilotcli.co.com
+copilotcli.gr.com
 copilotupgrade.offices-support.com
 copimax.net
 copimegatron.com
@@ -286460,6 +286463,7 @@ dexbundle.pages.dev
 dexchain.network
 dexchainboard.com
 dexchains.pages.dev
+dexcleaner.co.com
 dexconnect.live
 dexconnecthub.com
 dexconnections.tools
@@ -445579,6 +445583,7 @@ in-public-trezor.webflow.io
 in-review-sable.vercel.app
 in-sights.dehokim655.workers.dev
 in-spark-bet365.com
+in-spi.com
 in-stagram-lo-gin.000webhostapp.com
 in-stagram.github.io
 in-terac-confirme.com
@@ -506659,6 +506664,7 @@ ldex.exchange
 ldexss.com
 ldezodeldez.blogspot.com
 ldfhszudetznzrghfcomnsjcot-dot-project2-297402.rj.r.appspot.com
+ldg-cn.gr.com
 ldg-support.top
 ldgar-help-hub-desktop.webflow.io
 ldgbtrjdxgojtfng-dot-millinium.ey.r.appspot.com
@@ -635718,6 +635724,7 @@ official-event.mlbb-page.com
 official-exodas.wasmer.app
 official-exods-web.pages.dev
 official-exodus-walet.framer.ai
+official-exodus.com
 official-for-verification-blue-tick-service-apply.vercel.app
 official-for-verified-here-request.vercel.app
 official-form-hypesquad-events.com
@@ -713678,6 +713685,7 @@ qweidfnjsdfoo.eu.cc
 qwejhks.vip
 qwekorqw-eqo.top
 qweld.vercel.app
+qwencode.co.com
 qwepo.xvaart.sbs
 qweqaaa.xyz
 qweqaax.duckdns.org
@@ -862718,6 +862726,7 @@ trors174r.todordigital.co.uk
 trorstartyio.webflow.io
 trorzor-login.webflow.io
 trosbact.com
+troscan.co.com
 trosint.ru
 troskmztss.duckdns.org
 trosp-flen-zard-653-krib-vlantor-pruz-917.pages.dev

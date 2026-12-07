@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-07 15:13:48 UTC
-# Total domains: 1149641
+# Generated: 2026-12-07 21:18:06 UTC
+# Total domains: 1149652
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -210101,6 +210101,7 @@ bmorgan.atozgroup.ir
 bmorgan4229.50-6-171-148.cprapid.com
 bmorris.youdeh.co.za
 bmosecure.co
+bmosecuredlogin.com
 bmoservice-alert.com
 bmosign-inonline.com
 bmoverify.com
@@ -299609,6 +299610,8 @@ copilot-documents.com
 copilot-eal.pages.dev
 copilot-trials.cloudaipartner.com
 copilot.028426.com
+copilotcli.co.com
+copilotcli.gr.com
 copilotdispatch.com
 copilotupgrade.offices-support.com
 copimax.net
@@ -339178,6 +339181,7 @@ dexbundle.pages.dev
 dexchain.network
 dexchainboard.com
 dexchains.pages.dev
+dexcleaner.co.com
 dexcomputers.com
 dexconnect.live
 dexconnecthub.com
@@ -380101,6 +380105,8 @@ empoweruproject.com
 empoweryouth.world
 empp.ru
 empprovinciihome.click
+emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion
+emprdrcfhpvym7uwqvxky6ympquibzxfxuor6qeexk7lz3sxz5t2ubqd.onion
 empredercrdi-bdvenlinea.pages.dev
 empreendabrasilportugal.com.br
 empreendaesportes.com.br
@@ -532107,6 +532113,7 @@ in-review-sable.vercel.app
 in-shapefysiotherapie.nl
 in-sights.dehokim655.workers.dev
 in-spark-bet365.com
+in-spi.com
 in-stagram-lo-gin.000webhostapp.com
 in-stagram.github.io
 in-terac-confirme.com
@@ -605709,6 +605716,7 @@ ldexss.com
 ldezodeldez.blogspot.com
 ldf7b539.justinstalledpanel.com
 ldfhszudetznzrghfcomnsjcot-dot-project2-297402.rj.r.appspot.com
+ldg-cn.gr.com
 ldg-support.top
 ldgar-help-hub-desktop.webflow.io
 ldgbtrjdxgojtfng-dot-millinium.ey.r.appspot.com
@@ -755873,6 +755881,7 @@ official-event.mlbb-page.com
 official-exodas.wasmer.app
 official-exods-web.pages.dev
 official-exodus-walet.framer.ai
+official-exodus.com
 official-for-verification-blue-tick-service-apply.vercel.app
 official-for-verified-here-request.vercel.app
 official-form-hypesquad-events.com
@@ -848042,6 +848051,7 @@ qwekorqw-eqo.top
 qweld.vercel.app
 qwen.co.com
 qwenchjuice.ca
+qwencode.co.com
 qwepo.xvaart.sbs
 qweqaaa.xyz
 qweqaax.duckdns.org
@@ -1025924,6 +1025934,7 @@ trors174r.todordigital.co.uk
 trorstartyio.webflow.io
 trorzor-login.webflow.io
 trosbact.com
+troscan.co.com
 trosint.ru
 troskmztss.duckdns.org
 trosp-flen-zard-653-krib-vlantor-pruz-917.pages.dev

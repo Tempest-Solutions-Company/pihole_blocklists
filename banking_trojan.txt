@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Banking Trojan
-# Generated: 2026-12-07 15:13:48 UTC
-# Total domains: 12707
+# Generated: 2026-12-07 21:18:06 UTC
+# Total domains: 12709
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -4730,6 +4730,8 @@ emmaeluca.com
 empautlipa.com
 employee-erc.com
 employeehandbookcompliance.com
+emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion
+emprdrcfhpvym7uwqvxky6ympquibzxfxuor6qeexk7lz3sxz5t2ubqd.onion
 ems-sl.com
 emsd4.com
 emtg.top
