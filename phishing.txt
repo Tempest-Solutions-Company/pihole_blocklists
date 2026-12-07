@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Phishing
-# Generated: 2026-12-07 00:18:59 UTC
-# Total domains: 964352
+# Generated: 2026-12-07 03:04:57 UTC
+# Total domains: 964354
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -318599,6 +318599,7 @@ emaile.site
 emailenc.ir
 emailencryption.solutions
 emailer.coastsearealestate.com
+emailer.emfluence.com
 emailes.weebly.com
 emailex-knf-gov-pl.infinityfreeapp.com
 emailfacebooksecurity.pages.dev
@@ -676236,6 +676237,7 @@ pn-mempawah.go.id
 pn-poso.go.id
 pn-promotion.com
 pn-samarinda.go.id
+pn-sampit.go.id
 pn-sangatta.go.id
 pn1-eight.vercel.app
 pn1-three.vercel.app
