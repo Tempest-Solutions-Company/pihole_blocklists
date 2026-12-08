@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Phishing
-# Generated: 2026-12-08 12:09:40 UTC
-# Total domains: 964966
+# Generated: 2026-12-08 15:13:59 UTC
+# Total domains: 964967
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -908021,6 +908021,7 @@ vivanatural.ar
 vivanderaliterariadelsinu.com
 vivanoticiando.com
 vivantis-ro.sbs
+vivantis-shoopro.sbs
 vivantis.1day-sk.shop
 vivantis.cosibellapl-co.com
 vivantis.cosmetica-sale.com
