@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Phishing
-# Generated: 2026-12-09 15:15:04 UTC
-# Total domains: 965398
+# Generated: 2026-12-09 21:19:25 UTC
+# Total domains: 965400
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -802405,6 +802405,8 @@ sportisimo.ddeichmann-de.com
 sportisimo.flyingtiger-dk.shop
 sportisimo.hoferrat.sbs
 sportisimo.iiifinestore-rocccc.sbs
+sportisimo.jyssk.sbs
+sportisimo.jyssk.shop
 sportisimo.manorswiss.sbs
 sportisimo.mrwonderful-esvasfafs.sbs
 sportisimo.outlcsale.com
