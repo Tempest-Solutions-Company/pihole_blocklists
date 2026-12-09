@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Banking Trojan
-# Generated: 2026-12-09 12:09:48 UTC
-# Total domains: 12709
+# Generated: 2026-12-09 15:15:04 UTC
+# Total domains: 12712
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -5730,6 +5730,8 @@ gm229.cc
 gmail-verify.com
 gmconstructionny.com
 gmdal.com
+gmeltd.com
+gmeltdus.com
 gmfctn.com
 gmgn-app.com
 gmuldjcsy.net
@@ -9748,6 +9750,7 @@ qastaff-systemqa-21808589-yys.xyz
 qastaff-systemqa-3289551-1695219923157.xyz
 qbesza.com
 qbot.zip
+qbpremiumsupports.com
 qbra7.com
 qckenter.com
 qd5osjvgikmdmcgv.ru
