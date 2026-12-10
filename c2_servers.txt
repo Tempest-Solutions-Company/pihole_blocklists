@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - C2 Servers
-# Generated: 2026-12-10 03:05:02 UTC
-# Total domains: 130656
+# Generated: 2026-12-10 09:09:25 UTC
+# Total domains: 130657
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -27752,6 +27752,7 @@ cloverinsonlogistic.com
 clovermark.cc
 cloverpress.us
 cloverrei.com
+cloveryieldgrove.solutions
 clovisitconsultants.com
 clovislawgroup.com
 clown.com.tw

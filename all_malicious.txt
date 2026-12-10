@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-10 03:05:02 UTC
-# Total domains: 1150628
+# Generated: 2026-12-10 09:09:25 UTC
+# Total domains: 1150629
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -275679,6 +275679,7 @@ clovernigeria.com
 cloverontheridge.com.usrfiles.com
 cloverpress.us
 cloverrei.com
+cloveryieldgrove.solutions
 clovfinancialbank.com
 clovisitconsultants.com
 clovislawgroup.com
