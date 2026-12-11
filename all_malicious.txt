@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-11 12:09:43 UTC
-# Total domains: 1151344
+# Generated: 2026-12-11 15:14:07 UTC
+# Total domains: 1151371
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -160778,6 +160778,7 @@ auth-o34chase.duckdns.org
 auth-oab.ocry.com
 auth-office.on-fleek.app
 auth-office365.pages.dev
+auth-officecareers.com
 auth-officehost364.duckdns.org
 auth-onedrive-secure.pages.dev
 auth-onedriveverificationapp.biz
@@ -250815,6 +250816,7 @@ cdn146-reportdump.coupons
 cdn1472.myveroangel.com
 cdn196888888.com
 cdn2-fetch.praxo6lin.in.net
+cdn2.info
 cdn20-ch-us.mulcahyplumbing.com.au
 cdn2003.myveroangel.com
 cdn3dist.primanode.in.net
@@ -277642,6 +277644,7 @@ cnct-wall.gitbook.io
 cnctechexpo.com
 cncvgn.pages.dev
 cncxtz.com
+cnd-lin-2026.com
 cnd-netcoins-logi--ca-com.webflow.io
 cnd-tangerine.top
 cnd.bagsrad.com
@@ -285496,6 +285499,7 @@ com-a04k.sbs
 com-a0rl.xin
 com-a2nh.xin
 com-aca.top
+com-access-sharepoint.com
 com-access.online
 com-account.center
 com-account.ru
@@ -397065,6 +397069,7 @@ ext1proc.usurylocomotive.in.net
 ext1proc.vectordiffusion.in.net
 ext1proc.vectorstreamlink.in.net
 ext1sync.volumetricproxy.in.net
+ext2.info
 ext2base.operationalmatrix.in.net
 ext2base.vectoraltimeter.in.net
 ext2base.virtualinterfacenet.in.net
@@ -458193,6 +458198,7 @@ gfmuomz.pinbahiis.com
 gfmw.guestaccessportal.com
 gfmyzoxkgva9vaaxxj.qwo231sdx.club
 gfmzftiqz.wcnv20.cn
+gfmzrsj.icu
 gfnbtr.bhtrdm.workers.dev
 gfnewagh.com
 gfnht.blogspot.fi
@@ -458563,6 +458569,7 @@ ggguufeuyyy.cn
 gggyxu77.pages.dev
 ggh5e4h54.cc
 gghack.ru
+ggheshzr.icu
 gghet.camdvr.org
 gghgbgbggbbg.000webhostapp.com
 gghghgj.weebly.com
@@ -458589,6 +458596,7 @@ ggijxsauokmail.jimpike.com.au
 ggik.info
 ggimeni-usa.godaddysites.com
 ggimnniloggn.godaddysites.com
+ggioawk.icu
 ggip1.xyttx.biz.id
 ggipedfuyuyu676778.weeblysite.com
 ggitkzzn.derbi.promo
@@ -458613,6 +458621,7 @@ ggkbnotnox.cn
 ggkep1.mkahd.gq
 ggkhlkhlk-hhjgjgkui.azurewebsites.net
 ggkjgcb.com
+ggkjisle.icu
 ggkngpssanil.com
 ggkpyox.cn
 ggkwiceyxcyitymm-dot-millinium.ey.r.appspot.com
@@ -458672,12 +458681,15 @@ ggntx.blogspot.sn
 ggntz.blogspot.sn
 ggnwhpkeadlvbvbhdvbrptvptj-dot-gloff849483.uk.r.appspot.com
 ggnytlvj.betnef.bet
+ggoadlp.icu
 ggoapwkksaomrdlx-dot-millinium.ey.r.appspot.com
+ggoawls.icu
 ggoggoff.wikaba.com
 ggogle.co.in
 ggogmaoyoguaycie.xyz
 ggoigaeocaywuecw.xyz
 ggojo.top
+ggolshhk.icu
 ggoni2.godp4y.com
 ggoogle.com
 ggoojld.ru
@@ -462435,6 +462447,7 @@ gldemall.top
 gldhost.com
 gldserute.online
 gldvzhiddydnjzfg-dot-millinium.ey.r.appspot.com
+gle-access-eventregister.icu
 gle.jangkarsm188.top
 gle.psgiran.news
 gle.zo6r.ru
@@ -520259,6 +520272,7 @@ i5b0fml8zh.workers.dev
 i5iae-fxw-zqzu-28tzi-04122026-aa.pages.dev
 i5imboqlby.workers.dev
 i5k07nkj6.indylatinawrds.com
+i5m.org
 i5o6a-41x-c9qd-zzkid-04-10-2026-hh.pages.dev
 i5qx6d2cn.we9ixzz.co
 i5rowdvsmb3nqtzei0enrpewxrp1b.richardl.xyz
@@ -700855,6 +700869,7 @@ molerok.mom
 molerooftalmologia.com.br
 moleroos.pro
 molescana.vercel.app
+moleskine.mom
 molesmotorsports.com
 molev35466.temp.swtest.ru
 moleystonecaps.com
@@ -755407,6 +755422,7 @@ offcal-trzzrstrt-net.weebly.com
 offce4765voice-messagecenter-listentmessage-officemessage0ffce3.s3.eu-de.cloud-object-storage.appdomain.cloud
 offcedocsign0643.iexeuniversidad.com
 offces.club
+offcevent-auth.com
 offcevoice.com
 offcevoicemessage465-packmesssageaudiolisten-bucketvoicemessage.s3.eu-de.cloud-object-storage.appdomain.cloud
 offchain-oraclesync.com
@@ -823317,6 +823333,7 @@ promisecompact.com
 promised-guide-dpi-sydney.trycloudflare.com
 promisegracecare.com
 promisenergy.com
+promiseroastco.mom
 promisingamused.top
 promissory-reenlist.000webhostapp.com
 promitheas.store
@@ -885253,6 +885270,7 @@ rspmpanyabungan.com
 rspnyi.rvvtr.xyz
 rspottym.xyz
 rsppmultiservice.it
+rspvsigninapp.icu
 rsquxl.webwave.dev
 rsqxauxxb.jackfrostloghomesanddesign.com
 rsr-olymp.ru
@@ -885337,6 +885355,8 @@ rsvmgmbh.at
 rsvniima.org
 rsvp-agency.com
 rsvp-restaurant.com
+rsvpconnect-events.com
+rsvpevents-connect.com
 rsvpevents.com.au
 rsvpforloveones.com
 rsvtzfuolyjc.99w97k.cn
@@ -922057,6 +922077,7 @@ sharefilefor.space
 sharefilem3650.documentation-m3650676556.workers.dev
 sharefileoutlookfile.us-mia-1.linodeobjects.com
 sharefileoutlookmail.us-lax-1.linodeobjects.com
+sharefilepoint.com
 sharefilepro.ddns.net
 sharefiler.duckdns.org
 sharefiles.app.link
@@ -923730,6 +923751,7 @@ shifthostunit.axonetworkhub.garden
 shiftnter.github.io
 shiftpoint.fastlane.coupons
 shiftrank.xyz
+shifts.icu
 shiftspace.creativemindsuaeu.com
 shiftup-eigyousupport.com
 shiftyleel.net
@@ -953937,6 +953959,7 @@ sport.kraftonevent.com
 sport.protected-secur.workers.dev
 sport2news.com
 sport666.org
+sport9green2026.com
 sportalys.net
 sportanalyst.co.za
 sportarenaaddidadco.000webhostapp.com
@@ -1040056,6 +1040079,7 @@ ulink.no
 ulisadekaj.com
 ulish-w2r-p86f-rikzw-23-10-2026-aa.pages.dev
 ulisses.us
+ulitllu.icu
 uliv.co.in
 uljbnszongfu6ra8.qwo231sdx.club
 uljlhenckplvoh.we9ixzz.co
@@ -1049590,6 +1049614,7 @@ us7i0ql7.sansekerta.org
 us8.static-fbcdn.online
 us8wdfzqz2a.wusps.xyz
 us92-secureamzon.servehttp.com
+us968web-zoom.us
 us98web.com
 us992home92.page.link
 us9aa.com
@@ -1113482,6 +1113507,7 @@ work-gran.wi3sorel.in.net
 work-group2.vym7lixar.in.net
 work-hub.online
 work-lu.cf-035.workers.dev
+work-meta.com
 work-pro.cfd
 work-rewards.com
 work-s.net
@@ -1114386,6 +1114412,7 @@ workforceconnect.co.nz
 workforcegroup.online
 workforcereadinesscompass.com
 workforcerelief.com
+workforibm.com
 workfromhomeinus.com
 workfromhomeplc.ru
 workfunnels.co.uk

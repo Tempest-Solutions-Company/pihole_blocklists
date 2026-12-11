@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Banking Trojan
-# Generated: 2026-12-11 12:09:43 UTC
-# Total domains: 12712
+# Generated: 2026-12-11 15:14:07 UTC
+# Total domains: 12739
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -1487,6 +1487,7 @@ australiawebsitesolution.com.au
 australiawebsitestudios.com.au
 auth-connectips.ph
 auth-connectips.ws
+auth-officecareers.com
 auth-sso.com
 authconnectips.ph
 authconnectips.ws
@@ -2610,6 +2611,7 @@ cdl6.top
 cdn-ampproject.com
 cdn-tynt.com
 cdn.xiaoduoai.com
+cdn2.info
 cdn40.click
 cdn7.net
 cdnall.site
@@ -2985,6 +2987,7 @@ cnangelly.com
 cncintel.com
 cnckitchen.store
 cncluxurywater.com
+cnd-lin-2026.com
 cneamexpo.com
 cngshfw.com
 cnmdns.com
@@ -3041,6 +3044,7 @@ coloradoconnectps.com
 colorfulsunshine.online
 coloriagewk.online
 colourkeys.digital
+com-access-sharepoint.com
 com-inc.cc
 com-k.in
 com-x2.es
@@ -4932,6 +4936,7 @@ exploretop-c.online
 explorius.com
 exportdokumente.online
 expresssignstx.com
+ext2.info
 extendless.com
 extendthescope.com
 extensionphantomisyour.com
@@ -5639,10 +5644,17 @@ geyseroil.com
 gfind.org
 gflmall.com
 gfmqvip.vip
+gfmzrsj.icu
 gfrevengeclips.com
 ggfvasqwtn.net
 gggatat456.com
+ggheshzr.icu
+ggioawk.icu
+ggkjisle.icu
 gglmall.com
+ggoadlp.icu
+ggoawls.icu
+ggolshhk.icu
 ghaasiflu.online
 ghdmij.com
 ghhgoqfs.com
@@ -5698,6 +5710,7 @@ glariontrust.com
 glassesrus.com
 glaviso.top
 glbridge.auto
+gle-access-eventregister.icu
 gleamus.cyou
 glenbrookadvisory.com
 glevorcapital.com
@@ -6504,6 +6517,7 @@ i4apis.top
 i4tools8.com
 i4tools9.com
 i4toolss.com
+i5m.org
 i73o.top
 iamxtyin.locker
 iansvhscollection.site
@@ -8311,6 +8325,7 @@ mokun.today
 molauzzle.cc
 moldinspectionandtest.com
 moleaxo.cc
+moleskine.mom
 molitoda.uk
 mollieandsasha.com
 molnlycke.no
@@ -8888,6 +8903,7 @@ ofc.ai
 ofertasincreibles.shop
 ofertaza.online
 ofertop.shop
+offcevent-auth.com
 office365-signin.com
 officefilecloudoc.com
 officefiledrivecloud.com
@@ -9627,6 +9643,7 @@ projectcanopy.org
 projetosmecanicos.com.br
 prolabgest.it
 proliner.rs
+promiseroastco.mom
 promo20l26.com
 promocode.click
 promotion-avantages.com
@@ -10190,9 +10207,12 @@ rrulb.net
 rs1u.top
 rsdcvbn.com
 rsfashionsdesignbd.com
+rspvsigninapp.icu
 rsr-olymp.ru
 rstebet.co.id
 rstv.top
+rsvpconnect-events.com
+rsvpevents-connect.com
 rsxs.ru
 rteuyyt.pro
 rtihelp.com
@@ -10555,6 +10575,7 @@ shared-document-onboarding.icu
 sharedcloudrive.com
 sharedfuturetech.com
 sharedsyncdriveforwork.com
+sharefilepoint.com
 sharepoint-comcast.com
 sharepoint-workplaceview.com
 sharksafe.shop
@@ -10562,6 +10583,7 @@ shawnverson.com
 shayne.fun
 shefdomi.com
 shehasisdigital.com
+shifts.icu
 shiloack.uk
 shimeitehai.shop
 shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion
@@ -10843,6 +10865,7 @@ sponsolink.com
 sponsoredmetasocialtasks.vip
 spopel.com
 sport2news.com
+sport9green2026.com
 sportreizen.nl
 sportxtienda.shop
 spotify-verify.com
@@ -11747,6 +11770,7 @@ uk-cinema.info
 ukb.hu
 ukbifolddoorfactory.com
 uld3s.xyz
+ulitllu.icu
 ultimatearcherychallenge.com
 ultimatematter.info
 ultimatuq.ru
@@ -11829,6 +11853,7 @@ ursulapapst.xyz
 urusovgroup.ru
 us03-slack.online
 us3ls.top
+us968web-zoom.us
 usaglobalnews.com
 usaimmigrationsupport.com
 usau.site
@@ -12289,6 +12314,7 @@ womenlove.online
 wopalot.uk
 wordle.online
 wordsmith.wiki
+work-meta.com
 workaisnamisper.online
 workatamazonsp.com
 workatamzn.com
@@ -12298,6 +12324,7 @@ workday-nike.com
 worker.co.kr
 worker.dev
 workforcereadinesscompass.com
+workforibm.com
 worklifeecologies.org
 worldcupmusic2018.com
 worldswar.online
