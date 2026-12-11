@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-11 00:58:05 UTC
-# Total domains: 1151119
+# Generated: 2026-12-11 03:04:57 UTC
+# Total domains: 1151120
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -1130247,6 +1130247,7 @@ xraiz.info
 xraiz.vip
 xram.onlinewebshop.net
 xranadev.github.io
+xrass.com
 xravensgame.com
 xraxil-somber-6b25yz-ithn-cravik.pages.dev
 xray-gifts.com

@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - C2 Servers
-# Generated: 2026-12-11 00:58:05 UTC
-# Total domains: 130657
+# Generated: 2026-12-11 03:04:57 UTC
+# Total domains: 130658
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -126707,6 +126707,7 @@ xr8edstresser.com
 xr9.nq-52.ru
 xrafxsq.thefenceguysinc.com
 xram.onlinewebshop.net
+xrass.com
 xray-gifts.com
 xray.messager.my
 xraydbdr.eng-thebrain-song.us
