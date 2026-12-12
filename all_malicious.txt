@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-12 03:04:57 UTC
-# Total domains: 1151561
+# Generated: 2026-12-12 09:09:13 UTC
+# Total domains: 1151562
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -644450,6 +644450,7 @@ mail-us-exg07-exgh0st-0wa.replit.app
 mail-us.stago.com
 mail-verification-security.weebly.com
 mail-verify-auth-sys.web.app
+mail-verify-center.com
 mail-vietnamairlines-online-id-network-common2-aj4myna0v.a-c-c.co
 mail-vocale-sms.web.app
 mail-w3redelivery.com
