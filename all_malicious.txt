@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-13 12:09:34 UTC
-# Total domains: 1152041
+# Generated: 2026-12-13 15:13:54 UTC
+# Total domains: 1152042
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -968002,6 +968002,7 @@ stewardtech.com
 stewart-brown-events.com
 stewart-tribe.com
 stewart.bravusmentores.com
+stewartarchitects.com
 stewartgauging.com
 stewarthomebuilders.com
 stewartmarketing.com
