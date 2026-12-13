@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-13 00:48:00 UTC
-# Total domains: 1151963
+# Generated: 2026-12-13 03:04:53 UTC
+# Total domains: 1151964
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -82561,6 +82561,7 @@ adthptigzqqrjzlr-dot-millinium.ey.r.appspot.com
 adtjumpstyle.com
 adtkf8.shop
 adtpagesec.com
+adtpix.com
 adtracksystem.com
 adtraffic.monster
 adtrucking.org

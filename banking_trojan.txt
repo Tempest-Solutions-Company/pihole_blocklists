@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Banking Trojan
-# Generated: 2026-12-13 00:48:00 UTC
-# Total domains: 12739
+# Generated: 2026-12-13 03:04:53 UTC
+# Total domains: 12740
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -760,6 +760,7 @@ adspowerch.com
 adspowercn.com
 adsservice2.org
 adsservices.uk
+adtpix.com
 adultedbexley.org
 adultfix.com
 adultizle69.net
