@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-14 12:09:36 UTC
-# Total domains: 1152426
+# Generated: 2026-12-14 15:13:53 UTC
+# Total domains: 1152439
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -112143,6 +112143,7 @@ amlglobal.eu
 amlhqmivrxoejrew-dot-millinium.ey.r.appspot.com
 amlinsight.io
 amlires.com
+amlkey.com
 amlligxuyx.duckdns.org
 amllogistics.com
 amlmalaysia.com
@@ -253715,6 +253716,7 @@ cert.privatekunde.info.id.20-77-98-86.cprapid.com
 cert.privatkunde.dan.20-4-34-89.cprapid.com
 cert.privatkunde.id.info.13-87-74-24.cprapid.com
 cert.reschedule.delivery.info.172-160-227-152.cprapid.com
+certa-pay.com
 certa.website
 certabtusgs.weebly.com
 certaiinlymoving.web.app
@@ -310020,6 +310022,7 @@ cryptomeshforge10.lol
 cryptomeshforge5.lol
 cryptometamask-wallet-extantion.webflow.io
 cryptominers.ae
+cryptomire.com
 cryptomixer-io.com
 cryptomixer.at
 cryptomixer.guru
@@ -383769,6 +383772,7 @@ enigmatic-peak-19656.herokuapp.com
 enigmaticamente.it
 enigmaticuii.com
 enigmawellness.ie
+enigmoss.com
 enigreen.net
 enileeducareplus.com
 enilnodrisrl.com
@@ -429656,6 +429660,7 @@ flag.facebookus-4542598939.drelsaadi.com
 flag.facebookus-736830657.drelsaadi.com
 flag.facebookus-7948471791.drelsaadi.com
 flag.facebookus-8604619030.drelsaadi.com
+flagaml.com
 flagbrandedge.vercel.app
 flagcontentbrandconnects.vercel.app
 flagcontentbuzzfactor.vercel.app
@@ -494394,6 +494399,7 @@ helderrendemvale.live
 heldoffni.org
 heldparcel-assist3.com
 helebaysoap.co.uk
+heleket.com
 heleket.io
 helemdurth.ddnsking.com
 helemduruth.com
@@ -743288,6 +743294,7 @@ noct.black0wl.ru
 noct.darkmint.ru
 noct.n1ghtwave.ru
 noct4.clearm0on.ru
+noctapay.com
 nocternblock.tk
 noctis-cipher-8592.s2506046.workers.dev
 noctis-custodian-61e1.s2506046.workers.dev
@@ -882432,6 +882439,7 @@ rootmeshsite.goddess-tapir.bet
 rootor.zzz.com.ua
 rootoria.store
 rootpanel.inthostingpro.com
+rootpeek.com
 roots-lab.org
 roots2nv.com
 rootsandextracts.com
@@ -993093,6 +993101,8 @@ tavquro-kxt-zenmavi-c3t6hp91.pages.dev
 tavquro-kxt-zenmavi-c5t8hp36.pages.dev
 tavrel.click
 tavrel.cloudrift.ru
+tavrion.net
+tavrion.org
 tavwork.com
 tavzavo-kxt-qelmora-r9t1hk63.pages.dev
 tavzori-mpt-qelmuxa-r1x6pu82.pages.dev
@@ -1017590,6 +1017600,7 @@ tokenah.app
 tokenairdrop.claims
 tokenaj.app
 tokenak.app
+tokenaml.com
 tokenan.app
 tokenannex.com
 tokenao.app
@@ -1149014,6 +1149025,8 @@ zlaszo.click
 zlataprace.eu
 zlatnictvimadr.cz
 zlatobazar.cz
+zlatocard.com
+zlatopay.com
 zlatsad47.ru
 zlauraooa5.wixsite.com
 zlavor-bintel-3b82fc-mrkt-grendal-3ai.pages.dev
