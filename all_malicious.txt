@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-14 21:18:27 UTC
-# Total domains: 1152439
+# Generated: 2026-12-14 22:48:39 UTC
+# Total domains: 1152440
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -769590,6 +769590,7 @@ opnesea-logii.pages.dev
 opneseas.com
 opninanupay.netlify.app
 opnito.github.io
+opnlink.com
 opnoit.prospy.com.br
 opnsea-login.mystrikingly.com
 opnsea-mintclivk39.vercel.app
