@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Phishing
-# Generated: 2026-12-19 00:50:29 UTC
-# Total domains: 969117
+# Generated: 2026-12-19 03:05:09 UTC
+# Total domains: 969118
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -232990,6 +232990,7 @@ cloudduou.com
 clouddurableuni.pages.dev
 cloude-15e5.karsonjacobsen.workers.dev
 cloude-dd47.aeancsesekhi.workers.dev
+cloude.ai
 cloudeadmin.com
 cloudeasy.cf
 cloudeasy.pw
