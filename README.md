@@ -12,11 +12,11 @@ If these blocklists help protect your network, consider supporting the developer
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J3J31HZAUU)
 
-**Last Updated:** 2026-12-19 22:51:14 UTC
+**Last Updated:** 2026-12-20 00:51:39 UTC
 
 ## 📊 Performance Statistics
 
-- **Phishing Domains:** 969,355
+- **Phishing Domains:** 969,507
 - **Malware Domains:** 67,357
 - **C2 Server Domains:** 131,071
 - **Banking Trojan Domains:** 12,820
@@ -27,11 +27,11 @@ If these blocklists help protect your network, consider supporting the developer
 
 | List | Description | Domains | Download |
 |------|-------------|---------|----------|
-| Phishing | Phishing domains and URLs | 969,355 | [Download](phishing.txt) |
+| Phishing | Phishing domains and URLs | 969,507 | [Download](phishing.txt) |
 | Malware | Malware hosting & distribution sites | 67,357 | [Download](malware.txt) |
 | C2 Servers | Command & control servers | 131,071 | [Download](c2_servers.txt) |
 | Banking Trojan | Banking trojan & financial malware | 12,820 | [Download](banking_trojan.txt) |
-| All Malicious | All threats combined | 1,155,021 | [Download](all_malicious.txt) |
+| All Malicious | All threats combined | 1,155,173 | [Download](all_malicious.txt) |
 
 ## 🚀 Quick Installation
 
