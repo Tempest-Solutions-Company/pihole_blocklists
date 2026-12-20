@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Phishing
-# Generated: 2026-12-20 00:51:39 UTC
-# Total domains: 969507
+# Generated: 2026-12-20 03:06:22 UTC
+# Total domains: 969508
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -116956,6 +116956,7 @@ army33.net
 army4.net
 armyblessing.wixsite.com
 armychildrenschools.serveirc.com
+armyeitaas.sharepoint-mil.us
 armygwd.cf
 armygwd.ml
 armymaill.github.io
