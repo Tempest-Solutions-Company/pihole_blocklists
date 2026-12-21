@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Phishing
-# Generated: 2026-12-21 15:14:54 UTC
-# Total domains: 970019
+# Generated: 2026-12-21 21:19:20 UTC
+# Total domains: 970072
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -99549,6 +99549,8 @@ anontom.000webhostapp.com
 anony.sa-east-1.elasticbeanstalk.com
 anonymixer.biz
 anonymixer.co
+anonymixer.org
+anonymixer.to
 anonymousrdc404.github.io
 anonymoussweb.github.io
 anonymsakash.github.io
@@ -155149,6 +155151,7 @@ balskklav.mom
 balskolbarca.azurewebsites.net
 balsstreri.cfd
 balt.oktatheme.com
+baltex.cc
 balteytjjl.duckdns.org
 baltfishplus.ru
 baltibur.intexom.com
@@ -168623,6 +168626,7 @@ betitatl.com
 betitonpartners.com
 betk365k.xyz
 betk365k16.cc
+betkarma.org
 betlink34.pro
 betlink43.pro
 betlink44.pro
@@ -174284,6 +174288,7 @@ bitmex-airdrop.com
 bitmicro.com
 bitminetechcompliance.com
 bitminex.000webhostapp.com
+bitmix.app
 bitmix.id
 bitmixlist.io
 bitmmaertlogin.webflow.io
@@ -174586,6 +174591,8 @@ bitwayconnects.com
 bitwayplus.com
 bitwinkoins.net
 bitwodedderejeyessuf.com
+bitxer.net
+bitxer.org
 bityli.com
 bityska.test-unifer.eu
 bitz.co.za
@@ -179103,6 +179110,8 @@ bminded.be
 bmindustrial.com.br
 bmintelligence.com
 bmiugruazsyiquhg-dot-millinium.ey.r.appspot.com
+bmix.cc
+bmix.to
 bmj.bmj.baddienails.net
 bmjhb.blogspot.hr
 bmjhb.blogspot.sn
@@ -240496,6 +240505,7 @@ coincommon.com
 coinconnect.onrender.com
 coinconnectwallet.com
 coincorrect.netlify.app
+coincraddle.co
 coindaporlugin.godaddysites.com
 coindapps.vercel.app
 coindappsnode.vercel.app
@@ -240787,6 +240797,9 @@ coinomi.bz
 coinomi.co.com
 coinomi.fi
 coinomi.ing
+coinomize.com
+coinomize.in
+coinomize.org
 coinomize.sbs
 coinomize.xyz
 coinone-co-kr.support
@@ -263023,6 +263036,7 @@ cryptomarketarena.com
 cryptomarketprime.com
 cryptometamask-wallet-extantion.webflow.io
 cryptomixer.at
+cryptomixer.eu
 cryptomixer.guru
 cryptomixinvest.pro
 cryptomixir.pro
@@ -268651,6 +268665,7 @@ cyperses.top
 cypgov.firebaseapp.com
 cypgov.web.app
 cyph0.qwo231sdx.club
+cyphergoat.org
 cypherhubs.com
 cyphersale.com
 cyploczuix.duckdns.org
@@ -303689,6 +303704,8 @@ drdragon.xyz
 drdronmetamknow.work.gd
 drduong.vn
 dread.infomaps.in
+dreadpirate.co
+dreadpirate.to
 dreadrs.com
 drealfmgrenada.com
 dream-base.com
@@ -362948,6 +362965,7 @@ flashfilewithoutpassword.com
 flashfood.cc
 flashfreight.pages.dev
 flashgride.vercel.app
+flashift.io
 flashing-quart.000webhostapp.com
 flashing-recommenda.000webhostapp.com
 flashingcards.com
@@ -362955,6 +362973,8 @@ flashinghouse.com
 flashion.top
 flashiousenterprise.com
 flashipa.com
+flashmixer.net
+flashmixer.org
 flashnet.id
 flashphotographypics.com
 flashsalesdom.com
@@ -382923,6 +382943,8 @@ genesisfilings.pages.dev
 genesiskeefer.com
 genesislogos.dev
 genesismedtransport.com
+genesismix.io
+genesismix.org
 genesisrestaurantng.com
 genesissecurities.in
 genesiswoodworking.co.zw
@@ -457959,6 +457981,7 @@ instasup.xyz
 instasupport.cf
 instasupportaccount.ml
 instasve.000webhostapp.com
+instaswap.cc
 instatakipci.xyz
 instatest077.000webhostapp.com
 instatokyo.000webhostapp.com
@@ -480589,6 +480612,7 @@ jokerelectronics.com
 jokerfabrication.com
 jokerffstore.netlify.app
 jokerlaw.com
+jokermix.org
 jokerslotvip.net
 jokerso.shop
 jokerspin3rd.com
@@ -485228,6 +485252,8 @@ justlookapp.com
 justlovetoys.com
 justmc.dk
 justmeandyou12.publicvm.com
+justmix.cc
+justmix.to
 justmod64.github.io
 justmoneykartalmercedes.duckdns.org
 justmonpr.com
@@ -586371,7 +586397,13 @@ mixedmg.com
 mixer-oreoo-51.com
 mixer-ours-louisiana-often.trycloudflare.com
 mixeraggregator.com
+mixerdream.io
+mixerdream.net
 mixero.biz
+mixero.com
+mixero.cx
+mixero.money
+mixero.org
 mixero.top
 mixfamfoury.com
 mixhitswebradio.com.br
@@ -586413,8 +586445,10 @@ mixtogolais.com
 mixtralina-baba14.ingress-erytho.ewp.live
 mixtum.at
 mixtum.biz
+mixtura.io
 mixturedrawing.win
 mixtureweb.com
+mixtwix.org
 mixup-datumou1201.com
 mixup201104.com
 mixupsoporte-ishop.com
@@ -628051,6 +628085,7 @@ noktamnela5r.blogspot.cl
 noktamnela5r.blogspot.co.ke
 noktamnela5r.blogspot.com.ar
 noktamnela5r.blogspot.com.au
+nokycscore.io
 nolabelsapparel.com
 nolahouse.net
 nolajaymesrealtor.com
@@ -650609,6 +650644,7 @@ orangefr81.yolasite.com
 orangefr9.godaddysites.com
 orangefr9.wixsite.com
 orangefr91.yolasite.com
+orangefren.co
 orangefrghty.weebly.com
 orangefrportail1.yolasite.com
 orangefrportail2.yolasite.com
@@ -655151,6 +655187,7 @@ owlfi.pages.dev
 owlie23.000webhostapp.com
 owlishly-grounds.000webhostapp.com
 owllblgxprywrbob-dot-millinium.ey.r.appspot.com
+owlmix.org
 owloks.2ix.de
 owlontei.com
 owlqwtxdlfgcwkat-dot-millinium.ey.r.appspot.com
@@ -668725,6 +668762,7 @@ paysafecard.wuaze.com
 paysafenauje.com
 paysafest.com
 paysal.live
+paysale.top
 paysaxn.cc
 paysb.top
 paysbillings.xyz
@@ -778763,6 +778801,7 @@ shapebtc.my
 shapen.top
 shapeplus.in
 shapeshifpt.click
+shapeshift.cc
 shapeshift.org.in
 shapeshiftt0.blogspot.com
 shapetex.com.bd
@@ -828741,6 +828780,7 @@ swapunib.xyz
 swapunibc.xyz
 swapunl.xyz
 swapzchainz.org.ng
+swapzone.org
 swaq.luxxeeu.com
 swara-art.github.io
 swaraajsports.com
@@ -852798,6 +852838,8 @@ thoreau.be
 thorellaz.com
 thoringr.com
 thorix-grid.pages.dev
+thormixer.net
+thormixer.org
 thorn-efficient-fluorine.glitch.me
 thorn-foam-plutonium.glitch.me
 thornburycastle.uk.com
@@ -852810,6 +852852,7 @@ thoroughswiftoutliers--wasajir154.repl.co
 thorpsuzuki.co.za
 thorstenmayer.ml
 thorswap-v2.xyz
+thorswap.cx
 thortraverse.com
 thorvaultdao.pages.dev
 those-success-hard.duckdns.org
@@ -870312,6 +870355,7 @@ tumalirrigation.s3.jp-osa.cloud-object-storage.appdomain.cloud
 tumbal.omba.my.id
 tumbal.sudaha.biz.id
 tumberfourie.co.za
+tumbler.cc
 tumbleweedsboutiques.com
 tumblrking.com
 tumbuangbarhuakgadang.github.io
@@ -878785,6 +878829,8 @@ uniiswap.click
 uniiswapp.com
 unijob.com.br
 unijoin.at
+unijoin.cc
+unijoin.org
 unijoin.top
 unijoin22.com
 unijoin77.com
@@ -924010,6 +924056,7 @@ web-metmsk-chrmxtens.gitbook.io
 web-miizuhabonk-japan-tephense.xyz
 web-mijnportal.xyz
 web-millionaire.site.ytwwrntym.com
+web-mixer.io
 web-mizuhebanik.top
 web-mizuhebank-co-jp.cyou
 web-mizuhebanlk.top
@@ -929243,6 +929290,7 @@ welisdfoark.azurewebsites.net
 welisfarg0.us.to
 welisfargo.serveirc.com
 welit147.gotdns.ch
+welivecrypto.io
 welkaa.d3hfarng025628.amplifyapp.com
 welkineng.com
 welkomtofacebook.weebly.com
@@ -935191,6 +935239,7 @@ whip-sequoia-card.glitch.me
 whip-snowy-flavor.glitch.me
 whip-zinc-factory.glitch.me
 whiplizard.github.io
+whir-mixer.to
 whir.guru
 whir.live
 whirlalphalobstarfi.pages.dev
@@ -938277,6 +938326,7 @@ wmiesciewazne.pl
 wmiesciewazne24.pl
 wmih.top
 wmintesaeventi.com
+wmix.cc
 wmjqszhxim.duckdns.org
 wmjvb.cn
 wmkwpnegfguu99.asaptraining.ca
@@ -952199,6 +952249,7 @@ xmqrb72kfly-zdcynpdr-2e5a8b-pj555c.pages.dev
 xmqv6a.5q5e5o.cn
 xmqvlj.cn
 xmr-mixer.to
+xmr2cex.net
 xmres.com
 xmrpcj.live
 xms.yoh.mybluehost.me
@@ -961037,6 +961088,7 @@ yomasolution-com.leadershipconsultingindia.com
 yomidev.github.io
 yomilas.github.io
 yomix.guru
+yomix.to
 yomix.top
 yomnz69kfyya.camdvr.org
 yomosmoarmocz.fynn81.workers.dev
@@ -966087,6 +966139,7 @@ zeuselevaajul.spahotel.guru
 zeusinnovation.com
 zeusinnovations.net
 zeusinnovations.org
+zeusmix.org
 zeusnumerix.com
 zeuspapa.xyz
 zeussc.ml
