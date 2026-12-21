@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Phishing
-# Generated: 2026-12-21 21:19:20 UTC
-# Total domains: 970072
+# Generated: 2026-12-21 22:50:03 UTC
+# Total domains: 970073
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -318787,6 +318787,7 @@ electrotimer.ru
 electrovoting.com
 electroware.co.za
 electrubtc.org
+electrum-app.com
 electrum-bch.net
 electrum-data.cc
 electrum-org-download.proengine-ultra24.com

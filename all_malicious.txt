@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-21 21:19:20 UTC
-# Total domains: 1155738
+# Generated: 2026-12-21 22:50:03 UTC
+# Total domains: 1155739
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -378637,6 +378637,7 @@ electroware.co.za
 electrozirveofficial.com
 electrubtc.org
 electrum-about.online
+electrum-app.com
 electrum-bch.net
 electrum-data.cc
 electrum-dogecoin.com
