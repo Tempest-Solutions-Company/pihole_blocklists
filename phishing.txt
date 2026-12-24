@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Phishing
-# Generated: 2026-12-24 00:51:28 UTC
-# Total domains: 970990
+# Generated: 2026-12-24 03:04:55 UTC
+# Total domains: 970991
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -220810,6 +220810,7 @@ chatgptbuddy.com
 chatgptlawbots-1319072254.cos.ap-bangkok.myqcloud.com
 chatgptmeta.app
 chatgptonly1122.leeyg0920.workers.dev
+chatgptsidebar.pro
 chatgroup-wa.duckdns.org
 chatgroup.wisezk.com
 chatgroupwa.duckdns.org
