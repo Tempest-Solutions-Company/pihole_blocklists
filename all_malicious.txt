@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-24 03:04:55 UTC
-# Total domains: 1156656
+# Generated: 2026-12-24 09:09:24 UTC
+# Total domains: 1156669
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -251511,6 +251511,7 @@ cdn-a-whatsapp.com.cn
 cdn-a085f7.cloudflareinsight.com
 cdn-ampproject.com
 cdn-aouth-biitbuy-sso.webflow.io
+cdn-apihub.org
 cdn-app-uphold.pages.dev
 cdn-assets.xyz
 cdn-auth-exdous-web3.teachable.com
@@ -372651,6 +372652,7 @@ edge-trezorsuite--faq.pages.dev
 edge-v3.orbitcapture.in.net
 edge-v6.rolfgrassinger.work
 edge-vaultura.com
+edge-webcache.buzz
 edge-website-juragan-v1.alphagg9.cyou
 edge-website-levina-v1.alphagg9.cyou
 edge-website-tokcabe-v1.aalmax9.cyou
@@ -966895,6 +966897,7 @@ staticsv.storedemo.vn
 statictab-d.statictab.com
 staticweb-bankofamerica-verify09.duckdns.org
 staticweb.bofaonline.click
+staticwebhelp.com
 staticwhoppingtitles.sdsdsdsd77dsdsd.repl.co
 statifile.sbs
 statik2.walmart0.com
@@ -1104433,6 +1104436,7 @@ webssys.dyndns-office.com
 webst221057e923b7cd12bc348.web.app
 webstartpublic.framer.media
 webstates.net
+webstatichelp.com
 webstatledger.webflow.io
 webste.danaidofficial-web.cloud
 webster-3bt.pages.dev
@@ -1108150,6 +1108154,7 @@ whaotapp.us.cc
 whaovb.wsetoap.club
 whapido.com.ar
 whapik.wctasgap.shop
+whapirelay.cfd
 whapp-lnc.com
 whapping-item.000webhostapp.com
 whapptr1.com.cn
@@ -1111849,7 +1111854,11 @@ whayuapp.top
 whayuf.wsetmap.club
 whb084gyonhpnm.qwo231sdx.club
 whbackend.ru
+whbeaconloop.bond
+whboltgauge.bond
 whbysnlfaa.duckdns.org
+whcablesync.cfd
+whcachesync.bond
 whcatsiapp.cn
 whcatslapp.cn
 whcatssp.top
@@ -1112056,6 +1112065,7 @@ whfgvapp.com
 whfhs.icu
 whfhs.top
 whfhs.xyz
+whflarewatch.buzz
 whflighting.com
 whfomhjs.xyz
 whftm.cn
@@ -1112700,6 +1112710,7 @@ whskujmnw1.cyou
 whsllbqwlkj.cn
 whslxz.cn
 whsotsapp.com
+whsparkrelay.cfd
 whsrapp.com
 whssaap-joingrub-terbaru.duckdns.org
 whsshj.xyz
@@ -1112714,6 +1112725,7 @@ whstappinvitegruptante.zzux.com
 whstappjoinmabar.duckdns.org
 whstaqq.com
 whstass.cc
+whstaticnode.buzz
 whstaucpp.top
 whstaxspp.cc
 whstazbo.com
@@ -1112952,6 +1112964,7 @@ whtss1118gb.ypp2.xyz
 whtssapp-grupviral2.tk
 whttsaptgrup.25u.com
 whttsaptgrup.ezua.com
+whturretgrid.buzz
 whtyfh.com
 whuberadvisor.com
 whubfgs.icu

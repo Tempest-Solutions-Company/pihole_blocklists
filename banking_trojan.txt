@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Banking Trojan
-# Generated: 2026-12-24 03:04:55 UTC
-# Total domains: 12820
+# Generated: 2026-12-24 09:09:24 UTC
+# Total domains: 12833
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -2618,6 +2618,7 @@ cdeyu.top
 cdjydqg.com
 cdl6.top
 cdn-ampproject.com
+cdn-apihub.org
 cdn-tynt.com
 cdn.xiaoduoai.com
 cdn2.info
@@ -4651,6 +4652,7 @@ ecysd.com
 eddies.com
 eddoorbefore.space
 edexmall.com
+edge-webcache.buzz
 edi8.top
 edikamin.com
 edisajalsjfdfh.shop
@@ -10986,6 +10988,7 @@ stateinfinity.com
 statemuseumpa.org
 static-addtoany.com
 static-js.com
+staticwebhelp.com
 statmy.site
 staturefinancialgroup.com.au
 staufen-baumaschinen.de
@@ -12255,6 +12258,7 @@ websitehitssupply.com
 websitelabsaustralia.com.au
 websitelistbuilder.com
 websitetraffichits.com
+webstatichelp.com
 webtimemypeoplenet.com
 webtoolbrowser.com
 webtools.co
@@ -12310,10 +12314,16 @@ wfypainting.com
 wgona.click
 wgooglegoogle.com
 whapido.com.ar
+whapirelay.cfd
 whartontechnologies.com
 whatcarolineread.co.uk
 whatsappbusineses.com
 whatsthis.io
+whbeaconloop.bond
+whboltgauge.bond
+whcablesync.cfd
+whcachesync.bond
+whflarewatch.buzz
 whghfpytehu.com
 whippleazzarellolaw.com
 whisperingpineslandscaping.ca
@@ -12328,8 +12338,11 @@ whmjlfs.com
 whois.com.ua
 whokilledsallyheet.com
 wholesalerandy.com
+whsparkrelay.cfd
+whstaticnode.buzz
 whtas.me
 whtsapp.online
+whturretgrid.buzz
 why-db-sometimes-fails.md
 widechanges.best
 widgets-wp.com
