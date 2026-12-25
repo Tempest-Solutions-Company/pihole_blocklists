@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-25 00:50:26 UTC
-# Total domains: 1156861
+# Generated: 2026-12-25 03:05:02 UTC
+# Total domains: 1156862
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -922708,6 +922708,7 @@ seservieces-kontenserces.art
 seseselow.my.id
 seset.duckdns.org
 sesetna.duckdns.org
+sesez.com
 seshasai077.github.io
 seshat-info.com
 seshegodigitalhub.co.za
