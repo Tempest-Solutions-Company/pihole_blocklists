@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-25 03:05:02 UTC
-# Total domains: 1156862
+# Generated: 2026-12-25 09:09:25 UTC
+# Total domains: 1156864
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -366247,6 +366247,7 @@ e-paymentremittanceslip-ref23567900945.jessicamongelli.repl.co
 e-paymentremittanceslip-ref78001690.iswellchukwu.repl.co
 e-perpus.sidoarjokab.go.id
 e-photoshop.com
+e-pidtrumka.news
 e-plasticcard.com
 e-plugh4.ntw.pt
 e-podroznik.pages.dev
@@ -940472,6 +940473,7 @@ smarwth.biz
 smarytie.ir
 smashaj.qpon
 smashdigital.shop
+smasheditua.up.railway.app
 smashingboss.com
 smashlocalmarketing.com
 smashshape.com
