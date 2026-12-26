@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Phishing
-# Generated: 2026-12-26 00:51:09 UTC
-# Total domains: 971364
+# Generated: 2026-12-26 03:05:05 UTC
+# Total domains: 971365
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -367050,6 +367050,7 @@ form-to-new-hypesquad-events.com
 form-update-tarif.france-trade.net
 form-uung.vercel.app
 form-wh.dikyt.site
+form.123formbuilder.com
 form.2shoppage.xyz
 form.app-langworth-fbmsnhwuwi.fwwwu4gyil-zng4p7vv54dp.p.runcloud.link
 form.bigshot-trade.com
