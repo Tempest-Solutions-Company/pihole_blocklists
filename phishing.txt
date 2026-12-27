@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Phishing
-# Generated: 2026-12-27 00:50:54 UTC
-# Total domains: 971546
+# Generated: 2026-12-27 03:05:06 UTC
+# Total domains: 971547
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -10596,6 +10596,7 @@
 1688-kf.vip
 1688-kg.vip
 1688.spring.pp.ua
+1688360.cc
 16883719-16-20211227182314.webstarterz.com
 168874628660-168874628660168874628660168874628660168874628660.optomaindustries.com
 168888365.com
