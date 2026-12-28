@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Phishing
-# Generated: 2026-12-28 12:09:58 UTC
-# Total domains: 971726
+# Generated: 2026-12-28 15:14:20 UTC
+# Total domains: 971727
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -582876,6 +582876,7 @@ microsoft-1723.conn.hk
 microsoft-1ogin.duckdns.org
 microsoft-2023-104328.weeblysite.com
 microsoft-360es.com
+microsoft-365-office.openai-service.world
 microsoft-365-ow.weebly.com
 microsoft-365.098294.com
 microsoft-365.cn
