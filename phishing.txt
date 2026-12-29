@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Phishing
-# Generated: 2026-12-28 22:51:13 UTC
-# Total domains: 971727
+# Generated: 2026-12-29 00:51:32 UTC
+# Total domains: 971847
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -62480,6 +62480,7 @@ accounts.googleee.cf
 accounts.googleonedrive.duckdns.org
 accounts.googlleee.tk
 accounts.gsuesrvom36serverblno1.com
+accounts.gvt3-mail.com
 accounts.gylab.com
 accounts.hngdcl.com
 accounts.improspb.com
@@ -63087,6 +63088,7 @@ acct0815date.duckdns.org
 acct10.cfd
 acct21.cfd
 acct7d2secu.duckdns.org
+acctable.cc
 acctaccess494.wixsite.com
 acctapproval.duckdns.org
 acctauth0873updw.sytes.net
@@ -81704,6 +81706,7 @@ alerts-arvest1.dyndns.org
 alerts-authorisepayee.com
 alerts-bancolombia.zz.com.ve
 alerts-banking.webcindario.com
+alerts-claims-verify-esl-org.sbs
 alerts-dbs.com
 alerts-device.co
 alerts-esl1-org.click
@@ -84541,6 +84544,7 @@ alleventpubgmobile2020.com
 alleyesonme.amacificrack.cloud
 alleyesonme.rakutmarketplace.info
 alleyflowers.com
+allfile.dft4qud89kpcy.amplifyapp.com
 allfinanciercolombiasitematrasacional.replit.app
 allfire.cl
 allfitnes.com
@@ -94476,6 +94480,7 @@ americasrelampago.com
 americasstreamingteam.com
 americasurbancampus.org
 americatb.com
+americathebountifulshow.amplify.app
 americatoq.net
 americauffe.com
 americausp.com
@@ -115363,6 +115368,7 @@ aramex.com-vzfai.life
 aramex.consignment-track.com
 aramex.d-track-au.com
 aramex.deliverystatus-au.com
+aramex.deliverystatus-qt.com
 aramex.dispatchqq.com
 aramex.e-track-au.com
 aramex.enjoyy.ink
@@ -198847,6 +198853,7 @@ bybit-aml-check.com
 bybit-aml.ru
 bybit-auditor.app
 bybit-auditor.one
+bybit-beta.vercel.app
 bybit-bybit-secure.webflow.io
 bybit-cfp.com
 bybit-check.info
@@ -229130,6 +229137,7 @@ claim-pork.pages.dev
 claim-profit.ltd
 claim-pub6g-654.kebutuhan.my.id
 claim-pulsa-dan-kuota-gratis.000webhostapp.com
+claim-r0bux-100k.blogspot.com
 claim-rbx.netlify.app
 claim-rec.vercel.app
 claim-rectify.pages.dev
@@ -230330,6 +230338,7 @@ claims-sky.app
 claims-skymoney.net
 claims-skymoney.xyz
 claims-text-esl-org.sbs
+claims-verify-esl-org.cfd
 claims.danaxkaget-id.my.id
 claims.distributions-ftx.cx
 claims.eisen.co
@@ -241771,6 +241780,7 @@ collaberatact.in
 collabfarecreated.pages.dev
 collabfareguardian.pages.dev
 collabfortlesscentral.pages.dev
+collablad.online
 collabland-link.com
 collabland-sync-database.firebaseapp.com
 collabland-sync-database.web.app
@@ -252560,6 +252570,7 @@ consulting-user-case-fc7ea.firebaseapp.com
 consulting-user-git-main-projects-munt.vercel.app
 consultingautomatix.com
 consultinge.mountcarmelschoolakola.org
+consultinggroup.appstryketransition.live
 consultingjok.com
 consultingml.it
 consultingqld.com
@@ -276764,6 +276775,7 @@ dazvani-mavzelo-rulkavi.pages.dev
 dazvani-ravkumo-zulmero-cu.pages.dev
 dazvani-rulzari-mavlori.pages.dev
 dazvani-rulzuko-velkari.pages.dev
+dazvani-zavkari-kervmari.pages.dev
 dazvani-zavkelo-mavkori.pages.dev
 dazvani-zermuko-kavlori.pages.dev
 dazvani-zorkari-velzuko.pages.dev
@@ -276785,6 +276797,7 @@ dazvuko-mavlori-rulmari.pages.dev
 dazvuko-rulmari-kavzelo-cu.pages.dev
 dazvuko-rulzani-velkelo.pages.dev
 dazvuko-velkari-mavzori.pages.dev
+dazvuko-velkari-ruldoro.pages.dev
 dazvuko-zermelo-kervzani.pages.dev
 dazydotz.com
 dazzl.ink
@@ -291636,6 +291649,7 @@ dichvu.diamondacademy.vn
 dichvudhl.com
 dichvuhoantienvnpay.com
 dichvunhantien.com
+dichvunhantien24s.online
 dichvuquocte.it.com
 dichvuquocte.net
 dichvuvinaphone.vn
@@ -299536,10 +299550,16 @@ docusign-payroll-verification30042024hbhr84093docusign9984jde.cellar-c2.services
 docusign-positions-4dd51b.netlify.app
 docusign-review.powsox.com
 docusign-serv.pages.dev
+docusign-server-stat-6k6a.bolt.host
+docusign-server-stat-9rra.bolt.host
+docusign-server-stat-ge40.bolt.host
+docusign-server-stat-pzaw.bolt.host
 docusign-server.github.io
 docusign-sev.pages.dev
+docusign-share-page-0b4j.bolt.host
 docusign-sharepoint.ausland.com.ph
 docusign-signinginvitation.kgvmerchandising.com
+docusign-static-page-nj1v.bolt.host
 docusign-ups.sa.com
 docusign-verify-auth.eportalsecure.workers.dev
 docusign-verify.co
@@ -301595,6 +301615,7 @@ download.active-version.com
 download.allegro-market.com
 download.apk-core.com
 download.arundelschool.net
+download.citi0662.cc
 download.downloader.city
 download.ebaymerchant.shop
 download.ebaymx.com
@@ -308230,6 +308251,7 @@ dymensions.netlify.app
 dymexconsulting.com
 dymlu.nttrans.cc
 dymmedicalcenter.com.vn
+dymnastique-servreucx.abrdns.com
 dymvoxrig1d3.richardl.xyz
 dyn-139-59-64-81-7254-4dee2f.klafive.com
 dyn-139-59-64-81-7254-511636.klafive.com
@@ -319739,6 +319761,7 @@ elitedevelopmentpro.com
 elitee.sbs
 elitee.site
 eliteedgetrainingsystems.com
+eliteelectric-shared-document-v23-sign-l03690.e-documents-mslive3650481.workers.dev
 eliteengineers.com.sg
 elitefightnight.com
 elitefiltroeoleo.com.br
@@ -334505,6 +334528,7 @@ expert-ts.kz
 expert.e-okinawa.tv
 expert.education
 expertambiental.com.br
+expertapp.vu
 expertassessoria.com.br
 expertcarzone.com
 expertconsultancy.ae
@@ -343304,6 +343328,7 @@ facebooklivepage.blogspot.com
 facebooklivesupport.com
 facebooklkhe7yw.lanjutkan.my.id
 facebooklock.itsaol.com
+facebooklog.webflow.io
 facebooklogi.com
 facebooklogii.blogspot.com
 facebooklogin-4cc.pages.dev
@@ -344320,6 +344345,7 @@ facebookverifiedaccount.com
 facebookverifikasimeta.mylink2k23.biz.id
 facebookverify.be
 facebookverify.rf.gd
+facebookverify.webflow.io
 facebookverifycenter.com
 facebookverifycenter.com.de
 facebookverifycenter.me
@@ -355126,6 +355152,7 @@ fedexswitzerlanddelivery-invoice-a66d9f.ingress-bonde.easywp.com
 fedextaiwanonlineshippingservice.builderallwppro.com
 fedextrack.click
 fedextrackcheque.vercel.app
+fedextrackinc.vercel.app
 fedextracking772980724289.web.app
 fedextrackingonlinedelivery.drm.com.ng
 fedextrackingstatus-nx940op7zz.edgeone.app
@@ -357589,6 +357616,7 @@ fg-dg5eaydg.4everland.app
 fg-jp.cc
 fg-jp.vip
 fg0.8f1.myftpupload.com
+fg03182-fluency-group-secdocs-review.profile-expolredoc-sec840360m.workers.dev
 fg0gvbe7p1jabpe0ss8cc1kec5o7lrhmhegqlg27eg77bn7rts8fjoo.siasky.net
 fg0ioevqd6ogcngfrc8idqme24e3gafvnepkborrs0v1fg5trhniiog.siasky.net
 fg0jt80q3d0vje9v9g5510vehdv9ht6ldo7ohvbo3sq966lc0pvs9t8.siasky.net
@@ -362270,6 +362298,7 @@ fitnhit.com.pk
 fitnosa.gotdns.ch
 fitnow.ir
 fitnspicyliving.com
+fito-ledger.pages.dev
 fitokuzigijot.weebly.com
 fitoru.com
 fitoslim.com.br
@@ -370243,6 +370272,7 @@ free-rewards-jai.the-pharaohs.pro
 free-rewards.xyz
 free-robinhoodlogin.gitbook.io
 free-robloz-beta.netlify.app
+free-robux-20.blogspot.com
 free-rolls-20.blogspot.com
 free-room.liveprivate.my.id
 free-scenes.000webhostapp.com
@@ -379882,6 +379912,7 @@ gateeioe.com
 gategourmetloginmlcrosoftonlineservices.ribeiroautocapas.com.br
 gategrouploginmlcrosoftonlineservices.ribeiroautocapas.com.br
 gatehervicesrevenue.servehttp.com
+gatehousebank.github.io
 gateindianidhi.com
 gatelogicsecurity.com
 gatemanparalegals.com
@@ -384818,6 +384849,7 @@ get-the-offer.net
 get-this-badge-opportunity8.vercel.app
 get-tick-fast.vercel.app
 get-tiktok.com
+get-to-190312210.pages.dev
 get-tosetup-page-adm048712.pages.dev
 get-translatorguides.ro.nf
 get-treezorsuite.webflow.io
@@ -397220,6 +397252,7 @@ greentreecolorado.com
 greenunion.ru
 greenupdowm.com
 greenvacationholidays.com
+greenval-portal.vercel.app
 greenvalleylawnmovershop.com
 greenverantechs.gq
 greenviewacc.com.au
@@ -407025,6 +407058,7 @@ gulliblespumpion.com
 gullibleteemingargument.interbancking.repl.co
 gulliver.ma
 gullposh.com
+gullydun.pw
 gullygames.com
 gulmust.com
 gulonpysmonist.com
@@ -411770,6 +411804,8 @@ hangardelpozoairplanes.com.br
 hangcha-rf.ru
 hangdandung.com
 hangfashion.com.vn
+hangikredin.com
+hangikredin.com.mavisancak.co
 hanginativingdiapperts-d85515.ingress-alpha.ewp.live
 hanging-grapes.duckdns.org
 hangingtenranch.com
@@ -438103,6 +438139,7 @@ iambrookswportal.github.io
 iambur.in
 iambybruce.shop
 iamchinomarin.com
+iamchiragsuthar.github.io
 iamchriswilliams.com
 iamcorona.com
 iamcrazyforyou.github.io
@@ -439910,6 +439947,7 @@ icloud.com.xusay.cn
 icloud.comlogins.us
 icloud.coms.mobi
 icloud.cuvid.cn
+icloud.cwpurschasing.com
 icloud.delacion.com
 icloud.device-in.us
 icloud.device.net.ar
@@ -450920,6 +450958,7 @@ info-usps.top
 info-utente.com
 info-validate.com
 info-valide-vos-infoconnexions.xyz
+info-vdtp.com
 info-verifica-prep.it
 info-verified-badges-centerr-form.tk
 info-verifieren.com
@@ -453675,6 +453714,7 @@ ingresa-monitoreo.replit.app
 ingresa-promericaonlline.usermn.repl.co
 ingresa-seguridad-personas.replit.app
 ingresa-seguro.info
+ingresa.firmdigital.site
 ingresaahoramx.webcindario.com
 ingresaalabanca.top
 ingresaatubanca.link
@@ -455017,6 +455057,7 @@ insightsnap.com
 insightsparks.com
 insightspeaker.com
 insighturdu.com
+insightuserportal.digital
 insightwealth.co.uk
 insigmarealestate.co
 insigniabybosa.6was9studio.com
@@ -461474,6 +461515,7 @@ invitemoderatorinstitute.com
 invitemyfriendcloud.click
 invitemyfriends.netlify.app
 invitemygroub.claimff18.my.id
+invitenest.vu
 invitepnnnchb.life
 inviter-hypesquad.com
 invites-team.azurefd.net
@@ -466161,6 +466203,7 @@ italy3.pages.net.br
 italyarchitecture.atspace.com
 italyb-1601.vercel.app
 italydigital.it
+italyspidarubasparefreash.courses
 italytoscana.com
 italyx-1601.vercel.app
 itamilaneu8.click
@@ -467395,6 +467438,7 @@ its.anjogroupinmobiliaria.com
 its.edu.in
 its.epicbarbershopny.com
 its.yucabina.com
+itsaabi.github.io
 itsaba.ir
 itsabhay.com
 itsabhi-nav.github.io
@@ -473246,6 +473290,7 @@ jellyfish-app-8kwui.ondigitalocean.app
 jellyfish-app-cwz5c.ondigitalocean.app
 jellyfish-app-eshkj.ondigitalocean.app
 jellyfish-app-jsmsz.ondigitalocean.app
+jellyfish-app-zsg5a.ondigitalocean.app
 jellyfish-sfldsfljds-dpsgh.ondigitalocean.app
 jellytotspreschool.co.uk
 jelo001.000webhostapp.com
@@ -489503,6 +489548,7 @@ kavazi.com
 kavc.org
 kavdani-kervzelo-mavzari.pages.dev
 kavdani-rulmuko-kervzari.pages.dev
+kavdani-velkari-mavzelo.pages.dev
 kavdari-kervmari-velzelo.pages.dev
 kavdari-mavzelo-velzuko.pages.dev
 kavdari-rulvori-cu12.pages.dev
@@ -489661,6 +489707,7 @@ kavzelo-dazmari-ruldoro.pages.dev
 kavzelo-dazvori-zulmuko.pages.dev
 kavzelo-dorkumo-zulvori.pages.dev
 kavzelo-kervari-zulmero.pages.dev
+kavzelo-kervmuko-zuldani.pages.dev
 kavzelo-mavdumo-zermari-cu.pages.dev
 kavzelo-mavlori-dazvuko.pages.dev
 kavzelo-rulmuko-velzani-cu.pages.dev
@@ -489671,6 +489718,7 @@ kavzelo-rulvani-mavdari.pages.dev
 kavzelo-rulvani-mavdoro.pages.dev
 kavzelo-rumvori-lazkumo.pages.dev
 kavzelo-veldari-dorkumo.pages.dev
+kavzelo-velzari-ruldoro.pages.dev
 kavzelo-zavdoro-velmuko.pages.dev
 kavzelo-zulvori-mavdari.pages.dev
 kavzori-velkari-mavdelo.pages.dev
@@ -491664,6 +491712,7 @@ kervmari-zavdani-mavluko.pages.dev
 kervmari-zavluko-zuldelo.pages.dev
 kervmari-zermuko-mavlori.pages.dev
 kervmari-zorkelo-zavzani.pages.dev
+kervmari-zulkelo-zavdani.pages.dev
 kervmari-zulvuko-dazlori.pages.dev
 kervmari-zulzelo-davkori.pages.dev
 kervmedia.com
@@ -491696,6 +491745,7 @@ kervvori-mavluko-zuldari.pages.dev
 kervzani-dazlori-velmari.pages.dev
 kervzani-dazmero-zulvori.pages.dev
 kervzani-mavdori-rulmero.pages.dev
+kervzani-mavdoro-rulmuko.pages.dev
 kervzani-mavdoro-zavmelo.pages.dev
 kervzani-mavdoro-zulvuko.pages.dev
 kervzani-ruldelo-cu12.pages.dev
@@ -491705,6 +491755,7 @@ kervzani-rulzelo-dorkari.pages.dev
 kervzani-veldari-zulmero.pages.dev
 kervzani-zulkari-velmuko.pages.dev
 kervzari-dorkumo-zulvani.pages.dev
+kervzari-mavluko-zuldoro.pages.dev
 kervzelo-dorkumo-mavzani.pages.dev
 kervzelo-mavdari-zorkumo.pages.dev
 kervzelo-mavdori-zulkavi.pages.dev
@@ -504918,6 +504969,7 @@ kzg-i.top
 kzg-j.top
 kzg-k.top
 kzg-m.top
+kzg42xuo-l4p8n1jdns-8rnl4pw9d-50n64s8w.pages.dev
 kzglg.vfmrgf.es
 kzgrpztvnxpjugbu-dot-millinium.ey.r.appspot.com
 kzgy0zhgnuooidfan4fqeu.53244ds.xyz
@@ -504985,6 +505037,7 @@ kzsryd.cn
 kzt.azurewebsites.net
 kztorgteh.kz
 kzu-bg.com
+kzu0-8.pages.dev
 kzucnjt.top
 kzufpyjtug.duckdns.org
 kzumt-5vz-3dyx-9bhgg-04122026-aa.pages.dev
@@ -506896,6 +506949,7 @@ landlinegoingaway.com
 landlordgame.com
 landlordlead.co.uk
 landmark-furniture.com
+landmark-ledger-app-demo.pages.dev
 landmark-netcoins-en.webflow.io
 landmarkmekonghotel.com.la
 landmarkmgmt.gardinary.com
@@ -508958,6 +509012,7 @@ lazvori-kelvako-murkzari.pages.dev
 lazvori-mavkelo-ravzani.pages.dev
 lazvori-vemkumo-zalkero.pages.dev
 lazvumo-dorkavi-mervelo.pages.dev
+lazvumo-kormari-davkelo.pages.dev
 lazwbc.com
 lazy-bull-c49ttzza.sandboxcms.com
 lazy-sourav.github.io
@@ -525145,6 +525200,7 @@ log1intomicroofficeoautuniversal.xyz
 log1n-coinbhase-resets-pass.dlmooredevelopers.top
 log1n-m1cr050ft0nl1n358939.duckdns.org
 log1n-micr0soft-resets-pass.519128.xyz
+log1n-shipmoney.com
 log2-oauthresponse-client.ba1n4hqcie51bba1dwn7.com.co
 log2microjoint.art
 log2microjoint.xyz
@@ -526980,6 +527036,7 @@ login-servicesinbox.com
 login-session-att-yahoo.studio.site
 login-seven-lime.vercel.app
 login-sfr.weebly.com
+login-sh1pm0ney.com
 login-sharepointdocoffice365mixcroxd.ga
 login-sharepointdocoffice365mixcroxd.gq
 login-sharepointmcrsoft365.cf
@@ -531495,6 +531552,7 @@ lorp-meta-zlin.pages.dev
 lorpdbdfpg.lhillswellnessr.ru
 lorprpx.cn
 lorqumi-kxt-zemvani-r8t6hk42.pages.dev
+lorqumi-kxt-zemveta-r3t8hk49.pages.dev
 lorqumi-kxt-zemveta-r9t1hk43.pages.dev
 lorquri-mpt-belfavi-a2h7ka83.pages.dev
 lorquro-kxt-zemveta-r6t1hk78.pages.dev
@@ -534811,6 +534869,7 @@ lustrous-crostata-fea8df.netlify.app
 lustrous-dodol-cdf07c.netlify.app
 lustrous-dsbf-75cd11.netlify.app
 lustrous-sable-385651.netlify.app
+lustrous-shortbread-50b496.netlify.app
 lustrous-taffy-6c1050.netlify.app
 lustygrandmother.com
 lusvjjgoeaflpclxydr.93399426.ca
@@ -538945,6 +539004,7 @@ m37o4-jaaaa-aaaad-qddpa-cai.raw.ic0.app
 m37olk8mwgezc3n7nnzy37h7d2w.qwo231sdx.club
 m38rjy2fexwpwcvd.53244ds.xyz
 m38xzmyzmpj7lkxs0s2ma7.wusps.xyz
+m3901083-labtend-shared-v23-c3850.profile-expolredoc-sec840360m.workers.dev
 m3agence.firebaseapp.com
 m3agence.web.app
 m3b.workers.dev
@@ -553905,6 +553965,7 @@ malvinyeung.com
 malvisood.github.io
 malviyakapil2002-dot.github.io
 malwaharvester.com
+malwaisw4534-monesta03-colanesi.pages.dev
 malware-protection923.com
 malware.testfire.me
 malwarebucket.com
@@ -556313,6 +556374,7 @@ maria-anfordern.de
 maria-fb-item.xyz
 maria-fb-marketplace.xyz
 maria-hussain2374.github.io
+maria-minee.blogspot.com
 maria-valentina-burguer.goomer.app
 maria.onesongatatime.ca
 maria.sgpermata.com
@@ -556678,6 +556740,7 @@ market-check-ad.halmar.com.au
 market-cheekk.000webhostapp.com
 market-confirmation.xyz
 market-cs2.top
+market-exclusive.event-en.com
 market-fb-75.1233374.com
 market-hive.vercel.app
 market-id-742274327-anunturi-de-vanzare.000webhostapp.com
@@ -560129,6 +560192,7 @@ mavangsaomai.com
 mavanteo.vercel.app
 mavanteoufwn.vercel.app
 mavdani-kervzelo-zulmari.pages.dev
+mavdani-velkari-zermuko.pages.dev
 mavdani-zermari-kavdoro.pages.dev
 mavdari-kavzelo-zorkumo.pages.dev
 mavdari-kervelo-zavzani-cu.pages.dev
@@ -560171,6 +560235,8 @@ mavdori-zermuko-kelzani.pages.dev
 mavdori-zulzani-rulmero.pages.dev
 mavdoro-kavkari-ruldani.pages.dev
 mavdoro-rulmari-kavzelo.pages.dev
+mavdoro-rulmuko-kavzelo.pages.dev
+mavdoro-zavkari-velzani.pages.dev
 mavdumo-ravlori-kervelo.pages.dev
 mavdumo-zavkelo-ravlori.pages.dev
 mavdumo-zelrani-kavkelo.pages.dev
@@ -560309,6 +560375,7 @@ mavluko-zavdelo-zermari.pages.dev
 mavluko-zermari-cu12.pages.dev
 mavluko-zermari-ruldelo.pages.dev
 mavluko-zermavi-kavdari.pages.dev
+mavluko-zermelo-ruldani.pages.dev
 mavluko-zervani-dazkori-cu.pages.dev
 mavluko-zulvori-rulmari.pages.dev
 mavmero-dorkari-zulvori.pages.dev
@@ -587053,6 +587120,7 @@ mitcomzra.icu
 miteamasklognin.gitbook.io
 mitechcreative.com
 mitemeskloginus.webflow.io
+mitemmask-wallal.gitbook.io
 miteri-crate-freefire5.duckdns.org
 miteva.website
 mitfnox.cn
@@ -591619,6 +591687,7 @@ mobilesys.bdoupdate.workers.dev
 mobilesystemsupdate.ddns.net
 mobiletechdoc.de
 mobileteslatencent.com
+mobiletornado.399202.com
 mobiletorque.net
 mobiletrack.serv00.net
 mobileupdate.cloud
@@ -597106,6 +597175,7 @@ msfycpljpi.5q5e5o.cn
 msg-americafirst.web.app
 msg-apple.services
 msg-banco.es
+msg-charge-claimnow-esl.sbs
 msg-chase.web.app
 msg-claims-esl-org.help
 msg-mtbank.firebaseapp.com
@@ -613486,6 +613556,7 @@ naturasoftware.com
 naturatv.ro
 naturayog.in
 naturblog.es
+nature-focus.399202.com
 nature-materials.ru
 nature-rim-place-sampling.trycloudflare.com
 nature1st.org
@@ -616285,6 +616356,7 @@ nen1mo003.000webhostapp.com
 nen1mo004.000webhostapp.com
 nen1mo01.000webhostapp.com
 nen3wob1tnkvurmka3upuugvafjoiy.qwo231sdx.club
+nenadic.net
 nenadkovacic.com
 nenber-garena.com
 nene-videos--lilo.blogspot.com
@@ -632915,6 +632987,7 @@ nsdmb.blogspot.bg
 nsdmb.blogspot.sn
 nsdmb.blogspot.ug
 nsdmsby.emsd.ir
+nsdocusign-share-sta-z7xk.bolt.host
 nsdprc.com
 nsdrh.blogspot.bg
 nsdrh.blogspot.is
@@ -645980,6 +646053,7 @@ online-microsoft-o365.com
 online-microsofts.dns.navy
 online-mobiboireviews.com
 online-mobilebanking.com
+online-msg-verify-esl.sbs
 online-mt-portal.misecure.com
 online-mt.com
 online-mtb-uth03.duckdns.org
@@ -646267,9 +646341,11 @@ online-verarbeitung-telekom.site
 online-verificatie.ml
 online-verify-au.com
 online-verify-msg-esl.cfd
+online-verify-msg-esl.sbs
 online-verify-security-update.com
 online-verify-stop.com
 online-verify-trust.com
+online-verify-txt-esl.sbs
 online-verify3billing.com
 online-verifypayee.page
 online-verlengingskosten.eu
@@ -652862,6 +652938,7 @@ orlen-x.web.app
 orlen.digital
 orlen.invstgo.top
 orlen.leadcryp.com
+orlen.promocja-vitay.pl
 orlen2pg.web.app
 orleninvest.com
 orlenplatfom.com
@@ -656655,6 +656732,7 @@ oz13a4yvq.qwo231sdx.club
 oz18d-hqn-wjv2-rara1-01-11-2026-aa.pages.dev
 oz2azo8.wusps.xyz
 oz3p1qg.wusps.xyz
+oz6311.craftum.io
 oz837sms.z1.web.core.windows.net
 ozabelmamouder.com
 ozairahmad2001.github.io
@@ -671289,6 +671367,7 @@ pedagiodigital-flow.com
 pedagiodigital-mu.vercel.app
 pedagiodigital.dynv6.net
 pedagiodigital.myvnc.com
+pedagiodigital.obases.com.br
 pedagiodigital.xo.je
 pedagiodigitallive.food
 pedagiodigitalonline.email
@@ -689002,6 +689081,7 @@ potolaproper.com
 potolkivmoskve.online
 potolok.farnedo.ru
 potolok.yar-art.com
+potomacdb.amplify.app
 potong.co
 potongbebek.github.io
 potontionalitybase100cope.mystagingwebsite.com
@@ -692784,6 +692864,7 @@ primetoto.com
 primetradingpartners.com
 primetradung221.github.io
 primetvrwanda.com
+primetvstreaming.com
 primeuniversity.edu.bd
 primeupdate.ca
 primevideo-com-br-ofertas-fatura.azurewebsites.net
@@ -693466,6 +693547,7 @@ privatelocalsex.pages.dev
 privatelogin.start.page
 privatemanage-5.vercel.app
 privatemanage1-8.vercel.app
+privatemeetingsinvitation.com
 privateofficeprotectioncore247ms-system.github.io
 privateonlineservice.online
 privatepageaccount-10.vercel.app
@@ -694323,6 +694405,7 @@ procuremeet.com
 procurement-department.com
 procurement.pass.or.tz
 procurement.sbs
+procurement.systemova.vu
 procurementhawk.com
 procurementorders.com
 procurerest.s3-tastewp.com
@@ -710483,6 +710566,7 @@ pullo.eu
 pullsogolapovaupsol.pages.dev
 pullstb.b-cdn.net
 pullthepinfitness.com
+pullurisaivitesh.github.io
 pulman-f1bc7c.ingress-florina.ewp.live
 pulmoclinic.com
 pulmu.standardseoservices.com
@@ -712446,6 +712530,7 @@ pzxdvpao.ml
 pzxdvpao.tk
 pzxixjwbkmos.5q5e5o.cn
 pzxqa.ink
+pzxqn04mjwy-lktvrren-7u6v8g-ds522a.pages.dev
 pzxqn05cmbj-dskrp97dsk-7x1v9d-ghf84t.pages.dev
 pzxqn05mjwr-lktvrrel-7u0s8g-ds000a.pages.dev
 pzxqn0eskra-lktvrwur-7x2v8d-ds622aghh4.pages.dev
@@ -719156,6 +719241,7 @@ r0biinho0d-logg-nv.godaddysites.com
 r0binhood-login.weebly.com
 r0binhoolieongg.gitbook.io
 r0bl0-verify.netlify.app
+r0bl00x.blogspot.com
 r0bl0x.vercel.app
 r0blox-rbx.blogspot.com
 r0blox.loclx.io
@@ -725046,11 +725132,13 @@ rbxew.blogspot.ru
 rbxexecutor.pages.dev
 rbxexntesions.com
 rbxextension.com
+rbxforkids.netlify.app
 rbxfun.netlify.app
 rbxg.club
 rbxgft1m.pages.dev
 rbxhere.com
 rbxkeys.info
+rbxkunyuk.blogspot.com
 rbxlab.st
 rbxlabs.tools
 rbxliy.com
@@ -725161,6 +725249,7 @@ rbxx2025k.blogspot.ro
 rbxx2025k.blogspot.sg
 rbxx2025k.blogspot.sk
 rbxx2025k.blogspot.ug
+rbxx255.netlify.app
 rbxx25k.blogspot.ch
 rbxx25k.blogspot.co.at
 rbxx25k.blogspot.co.ke
@@ -736495,6 +736584,7 @@ retail-santanbank.com
 retail.auth-user-48.com
 retail.santander.co.uk.user415.ga
 retailagee.com
+retailaicouncil.399202.com
 retailbd.org
 retailbrainbank.com
 retailcentral.com.au
@@ -740849,6 +740939,7 @@ ris-egy.com
 risa-2506.github.io
 risa-chicken.de
 risaamaliaxbigbooty.000webhostapp.com
+risamarisa1.blogspot.com
 risatic-1c.netlify.app
 riscmasre.com
 riscontro-app-isp.com
@@ -743849,6 +743940,7 @@ robiox.co
 robiox.co.in
 robiox.com.af
 robiox.com.am
+robiox.com.bz
 robiox.com.cm
 robiox.com.gr
 robiox.com.in
@@ -744439,6 +744531,7 @@ robvnagjhx.duckdns.org
 robwilliamsstudios.net
 robx-kappa.vercel.app
 robx.me
+robx.top
 robx255.blogspot.com
 robxhoodlogen.gitbook.io
 robxhoodlogiin.gitbook.io
@@ -746232,6 +746325,7 @@ rotnlxojtd.duckdns.org
 rotoflash.com
 rotomouldingmachine.com
 rotoms.co.uk
+rotools.app
 rotools.pro
 rotoplus.com.au
 rotor360.co.uk
@@ -749754,6 +749848,7 @@ rul.pages.dev
 rulcobsadb.ru
 ruldani-kavkari-velzuko.pages.dev
 ruldani-kervmari-zavzelo.pages.dev
+ruldani-mavkari-kavz.pages.dev
 ruldani-velzuko-kervmari.pages.dev
 ruldani-zumdani-rendumi.pages.dev
 ruldari-mavkari-zorkelo.pages.dev
@@ -762207,6 +762302,7 @@ scamsito.herokuapp.com
 scamwebsite.com
 scamzone223.duckdns.org
 scan-229e9.firebaseapp.com
+scan-antenna.399202.com
 scan-bb.com
 scan-document-authenticator-agewzwjkowrmlwy.us-east-1.linodeobjects.com
 scan-index-retrieve.vercel.app
@@ -771392,6 +771488,7 @@ security-server-stat-10n4.bolt.host
 security-server-stat-2fno.bolt.host
 security-server-stat-2fpy.bolt.host
 security-server-stat-3f7g.bolt.host
+security-server-stat-3g25.bolt.host
 security-server-stat-3gou.bolt.host
 security-server-stat-3i07.bolt.host
 security-server-stat-3nce.bolt.host
@@ -771408,6 +771505,7 @@ security-server-stat-d536.bolt.host
 security-server-stat-e8il.bolt.host
 security-server-stat-e97k.bolt.host
 security-server-stat-g316.bolt.host
+security-server-stat-h5n0.bolt.host
 security-server-stat-ioza.bolt.host
 security-server-stat-izjw.bolt.host
 security-server-stat-k5fy.bolt.host
@@ -777897,6 +777995,7 @@ settle.dhl.barrontelegraph.com
 settled-launches-ampland-qty.trycloudflare.com
 settlemennt.info
 settlement-rearrange.com
+settlement.systemova.vu
 settlementagreement-ref-1800749.us-east-1.linodeobjects.com
 settlementagrementrev.z13.web.core.windows.net
 settlementclaims.xyz
@@ -778760,6 +778859,8 @@ sfrdxhjgcjxv.blogspot.se
 sfreshprod.com
 sfresim.fr
 sfrfr.yolasite.com
+sfrfr2.weebly.com
+sfrfr3.weebly.com
 sfrfug72046.yolasite.com
 sfrgerardestmonami.com
 sfrgsdg.weeblysite.com
@@ -780165,6 +780266,7 @@ shared-debonair-fenugreek.glitch.me
 shared-docs-oauth.online
 shared-document-cfb9de.webflow.io
 shared-document-cloud.belcagoryateterla.workers.dev
+shared-document-reviews-pppp.secapspa-it.com
 shared-document.com
 shared-documents-access.shared-object-038572.workers.dev
 shared-documents.internal-net.net
@@ -780444,6 +780546,7 @@ sharepoint-purplefarmgeneticsl0912.purplefarmgenetics.workers.dev
 sharepoint-rfq-microsoft-secureshare-c0m-user-authentication.infura-ipfs.io
 sharepoint-sarpedonglobal.microsoft-outlook.mail.prompt.1lite.ink
 sharepoint-secure.share-point-doc-sharing.com
+sharepoint-server-st-q5en.bolt.host
 sharepoint-services-p.com
 sharepoint-system0912.strccc702011.workers.dev
 sharepoint-ten.vercel.app
@@ -780647,6 +780750,7 @@ shark-app-mp82f.ondigitalocean.app
 shark-app-nfuck.ondigitalocean.app
 shark-app-ohmap.ondigitalocean.app
 shark-app-s3wz5.ondigitalocean.app
+shark-app-y74rz.ondigitalocean.app
 shark.gettasap.xyz
 shark.tftpd.net
 shark404.com
@@ -785080,6 +785184,7 @@ sieamconmunity.com
 sieamcoonnmumnlty.com
 sieavsiao.com
 siebeneicheradvocacia.com
+siebertconstructioninc.amplify.app
 sieceducation.com
 siecioweogloszenia.pl
 sieck-kuehlsysteme.de
@@ -814610,6 +814715,7 @@ statement-account-info.172-174-59-108.cprapid.com
 statement-file-check-green.vercel.app
 statement-of-account-alpha.vercel.app
 statement-organaizerweb.000webhostapp.com
+statement-u8xyyn.amplify.app
 statement.amazingholidaycoupons.com
 statement.fb-importantalerts.com
 statement346784.weebly.com
@@ -814651,6 +814757,7 @@ static-help-center.site
 static-host-zt85am7j-nano.eu-central-1.clawcloudrun.com
 static-hub.xyz
 static-orchid-743996.framer.app
+static-page-for-nsdo-4xe4.bolt.host
 static-promote.weebly.com
 static-side-627110.framer.app
 static-website-environment--docu-sign-auth.replit.app
@@ -825224,6 +825331,7 @@ suporte-oficial.com
 suporte-online-aos-clientes.contactoimoveis.com.br
 suporte-seguranca.club
 suporte-virtual.xyz.dashboardtropa.com
+suporte.app-apple.online
 suporte.beatosmanueleadilio.com.br
 suporte.br-apple.cc.servidordehosting.xyz
 suporte.buscar-iphone.com
@@ -853074,6 +853182,7 @@ therealmyrn.github.io
 therealnurturers.com
 therealprocentre.com
 therealreal-com.blisswayconsulting.com
+therealsuperiorcards1.blogspot.com
 therealtorrick.com
 therecipemtf.com
 therecruiter.buzz
@@ -869586,6 +869695,7 @@ trustwallet-1e4.pages.dev
 trustwallet-2cl.pages.dev
 trustwallet-8xr.pages.dev
 trustwallet-activationverify.web7057.web07.bero-webspace.de
+trustwallet-ai.web.app
 trustwallet-app.io
 trustwallet-app.pages.dev
 trustwallet-appi.com
@@ -870279,6 +870389,7 @@ trzer-walet-in.pages.dev
 trzer-wallet.pages.dev
 trzero--usbridgedocs.webflow.io
 trzero-bridgedocs.webflow.io
+trzerooo-io-start.gitbook.io
 trzerwalletz.webflow.io
 trzexurwilsete.gitbook.io
 trzezroowaltat.webflow.io
@@ -902495,6 +902606,7 @@ vd-company.com
 vd.am-cdn.top
 vd.com.py
 vd.hiner86730.workers.dev
+vd03597634-shared-live-document-review-sign.quotation-document-038947.workers.dev
 vd0qobekdn417revxjxd.wearedhaka.com
 vd1it1rjipml0y2egibr.manxttrider.com
 vd1uhdqw5w.we9ixzz.co
@@ -903322,6 +903434,7 @@ velzari-kavmari-dazvori.pages.dev
 velzari-kervdelo-mavkari.pages.dev
 velzari-mavzuko-dorkani.pages.dev
 velzari-morkelo-ravdani.pages.dev
+velzari-zavkari-kervdoro.pages.dev
 velzari-zavmuko-dazlori.pages.dev
 velzari-zermuko-ruldani.pages.dev
 velzavo-mpt-felquri-c1x7me96.pages.dev
@@ -928189,6 +928302,7 @@ webin30.xyz
 webin4.xyz
 webin7.xyz
 webinare.mdigital.ch
+webinarlive.us
 webinars.cucea.udg.mx
 webinars.em.coopinfo.com.ar
 webinars.tech-institute.org
@@ -940246,6 +940360,7 @@ wombattea.nl
 womclbill.com
 womdrdjvtpaxnjlvqwcqvmgyxo-dot-gl9393jan.uk.r.appspot.com
 womebo.weiyikuai.top
+womenadventurenetwork.com
 womenandtechalbania.org
 womenempowerment.co.in
 womenfashionreview.com
@@ -963086,6 +963201,7 @@ your-profile-page.wapka.site
 your-reservat.info
 your-rewards.pages.dev
 your-rfp-is-ready-for-downlaod-rfprtyujgffuirfghjhdtykkjudguyej.us-east-1.linodeobjects.com
+your-robux-here.blogspot.com
 your-secure.info
 your-shipment-online.com
 your-spectrum-email-update-account.weeblysite.com
@@ -966356,6 +966472,7 @@ zauyxswfaymyqi273oapzw5.qwo231sdx.club
 zava.shopping
 zavar.hr
 zavdani-kervmari-dazlori.pages.dev
+zavdani-kervzelo-kavmari.pages.dev
 zavdani-mavkari-dazluko.pages.dev
 zavdani-rulmelo-kavkari.pages.dev
 zavdari-kavluko-dorkelo.pages.dev
@@ -966484,6 +966601,7 @@ zavmuko-kelmelo-rulzari-cu.pages.dev
 zavmuko-kelvani-rudmero.pages.dev
 zavmuko-kervdoro-velzani.pages.dev
 zavmuko-mavdari-zermzelo.pages.dev
+zavmuko-rulmari-dazkari.pages.dev
 zavmuko-rulmari-kavzelo.pages.dev
 zavmuko-velkari-rulzani.pages.dev
 zavmuko-velrani-kelmoro.pages.dev
@@ -967548,6 +967666,7 @@ zermelo-kavvori-velzuko.pages.dev
 zermelo-kavzani-rulvori.pages.dev
 zermelo-kavzari-vorkumo.pages.dev
 zermelo-kelzari-ravkumo.pages.dev
+zermelo-kervdani-mavlori.pages.dev
 zermelo-kervdoro-mavluko.pages.dev
 zermelo-kervzani-mavdori.pages.dev
 zermelo-mavdani-velzuko.pages.dev
@@ -967562,6 +967681,7 @@ zermelo-mpt-qafzuni-h6d4me72.pages.dev
 zermelo-mpt-qulfari-r5x3ka86.pages.dev
 zermelo-ravzani-velkuko-cu.pages.dev
 zermelo-ravzani-velkuko.pages.dev
+zermelo-ruldani-kavkari.pages.dev
 zermelo-rulmari-kervdoro.pages.dev
 zermelo-rulvumo-lavkori-3jt.pages.dev
 zermelo-velkari-zavmuko.pages.dev
