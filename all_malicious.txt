@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-29 09:09:23 UTC
-# Total domains: 1157548
+# Generated: 2026-12-29 12:09:48 UTC
+# Total domains: 1157615
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -72968,6 +72968,7 @@ account.cyou
 account.datedeath.com
 account.digitalfuture.sk
 account.direction-publicitaires-stewardship.com
+account.discoveryholidayparks.com.au
 account.diskominfo.natunakab.go.id
 account.documentprivatepolicy.com
 account.docusign.us.ci
@@ -115607,6 +115608,7 @@ ancient.tybocas.workers.dev
 ancientandbraveco.shop
 ancientandbraveonline.shop
 ancientaurajewelryofficial.shop
+ancientblox.com
 ancientdowsing.com
 ancienter.xyz
 ancienthotties.com
@@ -136106,7 +136108,10 @@ aramex.com-vzfai.life
 aramex.consignment-track.com
 aramex.d-track-au.com
 aramex.deliverystatus-au.com
+aramex.deliverystatus-qi.com
 aramex.deliverystatus-qt.com
+aramex.deliverystatus-qu.com
+aramex.deliverystatus-qy.com
 aramex.dispatchqq.com
 aramex.e-track-au.com
 aramex.enjoyy.ink
@@ -140830,6 +140835,7 @@ aryanjangra0001.github.io
 aryanjjchympa.github.io
 aryankarma.github.io
 aryankitj.github.io
+aryankumar222ay-lab.github.io
 aryanmittal11.github.io
 aryann0805.github.io
 aryann110.github.io
@@ -141177,6 +141183,7 @@ asassk.net
 asasya.com
 asasys.com.br
 asasyz.com
+asatcoltesend.best
 asatech.cf
 asatechw.ga
 asatechw.gq
@@ -238660,6 +238667,7 @@ cairneo-experts.fr
 cairnnprivate.com
 cairo-ledger-advanced.pages.dev
 cairo-ledger-business.pages.dev
+cairo-ledger-contracting.pages.dev
 cairo-ledger-industrial.pages.dev
 cairo-ledger-industry.pages.dev
 cairo-ledger-services.pages.dev
@@ -254850,6 +254858,7 @@ certificated000000000000000000000000000pages1192014541112020.enable-advance-cert
 certificates-nathan-timber-lifetime.trycloudflare.com
 certificates.plancakefinac.org
 certificates.wmfacademy.com
+certification-authentication-8e46.90856379.workers.dev
 certification-banquepostale.cq26403.tmweb.ru
 certification-hallmark-2a9a.s2485098.workers.dev
 certification-india.com
@@ -292172,6 +292181,7 @@ compensarloginmlcrosoftonlineservices.ribeiroautocapas.com.br
 compensated-hood.000webhostapp.com
 compensation-app.pages.dev
 compensation-apyx.fi
+compensation-augmentation-02b3.90601334.workers.dev
 compensation-brcregister.blogspot.com
 compensation-govusa.com
 compensation-kingston-cheque-bankruptcy.trycloudflare.com
@@ -310679,6 +310689,7 @@ crsolucionesinformaticas.com.py
 crsor.ve1.shop
 crsorg.us.cc
 crsorgi-gov.site
+crsorgm.buzz
 crsr6.codesandbox.io
 crsreo.com.au
 crssbd.org
@@ -327079,6 +327090,7 @@ dawn-odd-mall.glitch.me
 dawn-odd-mapusaurus-poiuytrfgd.glitch.me
 dawn-opposite-camera.glitch.me
 dawn-pine-5b7f.pedro-campos1093.workers.dev
+dawn-poetry-18e5.wangdongping071978.workers.dev
 dawn-route.ant5pender.in.net
 dawn-sky-0748.nash-auth.workers.dev
 dawn-snowflake-7446.fxtkerrot.workers.dev
@@ -327393,6 +327405,7 @@ dazvani-mavzelo-rulkavi.pages.dev
 dazvani-ravkumo-zulmero-cu.pages.dev
 dazvani-rulzari-mavlori.pages.dev
 dazvani-rulzuko-velkari.pages.dev
+dazvani-velzuko-mavlori.pages.dev
 dazvani-zavkari-kervmari.pages.dev
 dazvani-zavkelo-mavkori.pages.dev
 dazvani-zermuko-kavlori.pages.dev
@@ -354479,6 +354492,7 @@ docuuumennnntonline.top
 docuvault.cc
 docuverf.cfd
 docuware.duckdns.org
+docuworkspace.nz
 docuxreview.myportfolio.com
 docuzign.pages.dev
 docvdo.netlify.app
@@ -356280,12 +356294,16 @@ dorkani-zavmero-kelmuko.pages.dev
 dorkari-kavmuko-cu12.pages.dev
 dorkari-kavmuko-velzelo.pages.dev
 dorkari-kavzumo-mavlori-cu.pages.dev
+dorkari-kervzani-mavlori.pages.dev
 dorkari-kervzani-rulvuko.pages.dev
+dorkari-mavlori-ruldani.pages.dev
 dorkari-rulmuko-zulzani.pages.dev
 dorkari-rulvani-zulmero.pages.dev
 dorkari-velzuko-zermani.pages.dev
 dorkari-vemzelo-kulmavo.pages.dev
+dorkari-zavkari-kervmuko.pages.dev
 dorkari-zavmuko-velzari.pages.dev
+dorkari-zermari-ruldani.pages.dev
 dorkari-zermavo-kervluko.pages.dev
 dorkari-zulkelo-kervzani.pages.dev
 dorkari-zulmero-velzani.pages.dev
@@ -376740,6 +376758,7 @@ ejhgvjhfjhsdcjhvjhsdvjhms11.pages.dev
 ejhjhsv.ytyukai.cn
 ejhjui.web.app
 ejhtsjfjcw.duckdns.org
+ejibaby.cmk.ata.temporary.site
 ejidoopopeo.com.mx
 ejikpnydoohgqykvasldvukoqd-dot-gl9393jan.uk.r.appspot.com
 ejiobbne.cn
@@ -448149,6 +448168,7 @@ g755rs.crimsonridge.in.net
 g76nsry45ya8ck8le.laicommferhobackmica.ru
 g76w2vqs.techvigilante.com
 g76y7hnw.rabk0r5pech.ru
+g77-fryj-mgx-rag5n-lwpmy.pages.dev
 g7765.com
 g7777.org
 g77yyy6.weebly.com
@@ -469687,6 +469707,7 @@ goodweyy.vizvaz.com
 goodwhethergrcontest.000webhostapp.com
 goodwill.com.na
 goodwillgrycloa.meex.com.do
+goodwilljasone.com
 goodwillpublicsecschool.com
 goodwingroup.co.nz
 goodworkspirit.cf
@@ -506146,6 +506167,7 @@ hiurl.click
 hiursas.com
 hiusml.ga
 hiusna-helpr.ga
+hiusop.hiusngu.download
 hiusxy.braindyfender.com
 hiv-support.com
 hiv.qmsiuas.net
@@ -555743,6 +555765,7 @@ itca-net.umbler.net
 itcamhost.com
 itcapple.top
 itcard2.digital
+itcarehub.net
 itcarehub.org
 itcentralhelpdesk.net
 itcentralprotect.net
@@ -583728,6 +583751,7 @@ kavzari-dazmuko-zermelo-cu.pages.dev
 kavzari-dazmuko-zermelo.pages.dev
 kavzari-dazvuko-mavlori.pages.dev
 kavzari-lormuko-rumvori.pages.dev
+kavzari-mavdoro-zulkelo.pages.dev
 kavzari-mavluko-ruldelo.pages.dev
 kavzari-mavluko-zermdoro.pages.dev
 kavzari-ravdelo-mavzumo.pages.dev
@@ -586372,6 +586396,7 @@ kervuko-mavdari-zermelo.pages.dev
 kervuko-mavzari-rulmero.pages.dev
 kervuko-ravzari-dazmelo-cu.pages.dev
 kervuko-velmari-mavzelo.pages.dev
+kervuko-velzari-mavdoro.pages.dev
 kervumo-dazlori-zavmelo.pages.dev
 kervumo-mavlori-zorkelo.pages.dev
 kervumo-vazlori-damzelo.pages.dev
@@ -586398,6 +586423,7 @@ kervzelo-ruldari-kavmuko.pages.dev
 kervzelo-ruldari-zavmori.pages.dev
 kervzelo-rulmari-mavdani.pages.dev
 kervzelo-rulmari-zulvori.pages.dev
+kervzelo-velzari-mavdani.pages.dev
 kervzelo-zavkari-dazvani.pages.dev
 kervzelo-zavlori-velmari.pages.dev
 kervzelo-zavmari-dazvuko.pages.dev
@@ -598851,6 +598877,7 @@ kucoinrxlogine.webflow.io
 kucoinrz.azurewebsites.net
 kucoins-login.godaddysites.com
 kucoins-loginis.godaddysites.com
+kucoins-logins.gitbook.io
 kucoins-signin.com
 kucoins.cc
 kucoins.xin
@@ -604263,6 +604290,7 @@ ladger--ledgerliewlt.webflow.io
 ladger--startt.webflow.io
 ladger-com-start.blogspot.com
 ladger-index-dekstop.webflow.io
+ladger-liv-dessktop-en.pages.dev
 ladger-live-app.webflow.io
 ladger-live-info.pages.dev
 ladger-live-login.vercel.app
@@ -617317,6 +617345,7 @@ lighthearted-brigadeiros-a94fb4.netlify.app
 lighthearted-bublanina-08e4df.netlify.app
 lighthearted-faun-f9a385.netlify.app
 lighthearted-itauu-d6b343.netlify.app
+lighthearted-malasada-a7379f.netlify.app
 lighthearted-paletas-91f02f.netlify.app
 lighthearted-praline-6fc1ea.netlify.app
 lighthearted-sable-87d02d.netlify.app
@@ -667339,6 +667368,7 @@ mavanteo.vercel.app
 mavanteoufwn.vercel.app
 mavdani-kervzelo-zulmari.pages.dev
 mavdani-velkari-zermuko.pages.dev
+mavdani-velzari-kervdoro.pages.dev
 mavdani-zermari-kavdoro.pages.dev
 mavdari-kavzelo-zorkumo.pages.dev
 mavdari-kervelo-zavzani-cu.pages.dev
@@ -667380,6 +667410,7 @@ mavdori-kervzani-zulmuko.pages.dev
 mavdori-zermuko-kelzani.pages.dev
 mavdori-zulzani-rulmero.pages.dev
 mavdoro-kavkari-ruldani.pages.dev
+mavdoro-ruldani-kavzari.pages.dev
 mavdoro-rulmari-kavzelo.pages.dev
 mavdoro-rulmuko-kavzelo.pages.dev
 mavdoro-zavkari-velzani.pages.dev
@@ -667465,6 +667496,7 @@ mavkari-ruldelo-zavzani.pages.dev
 mavkari-velzani-kervmuko.pages.dev
 mavkari-velzuko-zermelo.pages.dev
 mavkari-zavdelo-kervzuko.pages.dev
+mavkari-zavdoro-velmuko.pages.dev
 mavkari-zermari-zavluko.pages.dev
 mavkari-zorkelo-zulvani.pages.dev
 mavkari-zuldani-rulmelo.pages.dev
@@ -667589,6 +667621,7 @@ mavvori-kervzani-rulmero.pages.dev
 mavzani-dazluko-rulmero.pages.dev
 mavzani-dazmero-kervluko.pages.dev
 mavzani-dazvuko-velkari.pages.dev
+mavzani-kavdoro-zermuko.pages.dev
 mavzani-kavmero-ruldavi.pages.dev
 mavzani-kelmoro-velzuko-9hk.pages.dev
 mavzani-kelmoro-velzuko.pages.dev
@@ -674514,6 +674547,7 @@ mercadolibre-details-clone-pxscz22tx-andreshense-gmailcom.vercel.app
 mercadolibre-details-clone.vercel.app
 mercadolibre-details.vercel.app
 mercadolibre-e0246b95b-roomdev.vercel.app
+mercadolibre-fullgarantia.web.app
 mercadolibre-m1.vercel.app
 mercadolibre-mx.com
 mercadolibre-nu.vercel.app
@@ -675014,6 +675048,7 @@ mercuryfabrics.com
 mercurymedical.cyou
 mercurymedical.xyz
 mercurynautikasrbija.rs
+mercuryway.space
 mercut.ro
 mercvdonegro.com
 mercy.vercel.app
@@ -709354,6 +709389,7 @@ mrsafebox.com
 mrsahotline.com
 mrsaimkhan00.github.io
 mrsampreston.com
+mrsatya00.github.io
 mrsbesse.com
 mrscftv.com
 mrschristinedilworth.org
@@ -767783,6 +767819,7 @@ online-personalsecure.help
 online-personas.leidysdobobuto.repl.co
 online-ph-zfqay.run-us-west2.goorm.io
 online-pichincha-ec.site
+online-pko-info.nav-upo-hu.net
 online-platform-support-5843e.firebaseapp.com
 online-platform-support-5843e.web.app
 online-platform-support-5b60d.firebaseapp.com
@@ -797854,6 +797891,7 @@ peluqueriaybellezaevas.com
 peluqueriayesteticapilmar.es
 peluquitas.top
 peluxa.com
+pelvar-goldenball.click
 pelvar.mintbrook.ru
 pelvicfloorhab.com
 pelvicfloorhab.net
@@ -802285,6 +802323,7 @@ phantom-wallut.weebly.com
 phantom-web-app.com
 phantom-win.net
 phantom-wollwt-us.wasmer.app
+phantom-x.pages.dev
 phantom-x.vercel.app
 phantom.butmenpower.com
 phantom.cards
@@ -826827,6 +826866,7 @@ projectextreme0006.firebaseapp.com
 projectextreme0006.web.app
 projectextreme0007.firebaseapp.com
 projectextreme0007.web.app
+projectfam5.vercel.app
 projectfile-authenoffice365.us-east-1.linodeobjects.com
 projectfileaccess.serveirc.com
 projectfilereview.ddns.net
@@ -859584,6 +859624,7 @@ raqfelo-mpt-qunvani-p6d4ka89.pages.dev
 raqfelo-mpt-zumqani-k7x5pe92.pages.dev
 raqfelo-mpt-zunqavi-h5d7ka82.pages.dev
 raqfelo-mpt-zunqavi-p9m3ka62.pages.dev
+raqfeni-mpt-vuzqaro-p4d8ka71.pages.dev
 raqfuni-mpt-vemzaro-k9d6pe72.pages.dev
 raqfuro-mpt-zelqani-h7d9ka64.pages.dev
 raqi-gamer.github.io
@@ -884199,6 +884240,7 @@ rocket.chel0be7upt.ru
 rocket.gadgetgrab.coupons
 rocket5webdesign.com
 rocketatt.com
+rocketbackups.com
 rocketbatteries.co.in
 rocketbet.pro
 rocketboost.de
@@ -890661,6 +890703,8 @@ ruldelo-dazkari-mavzuko.pages.dev
 ruldelo-zavzani-velmuko.pages.dev
 ruldi3i6rsfys.lspower.xyz
 ruldoro-kavdani-zavmuko.pages.dev
+ruldoro-mavkari-zavzelo.pages.dev
+ruldoro-zavmuko-kervzani.pages.dev
 ruldoro-zermari-kavkari.pages.dev
 rule-00878745.skinmavel.com
 rule-014825217.5themoments.com
@@ -891081,6 +891125,7 @@ rulmuko-mavdoro-zuldani.pages.dev
 rulmuko-mavzelo-dazkari.pages.dev
 rulmuko-vazdelo-cu20.pages.dev
 rulmuko-velzari-kavdani.pages.dev
+rulmuko-zavkari-zermari.pages.dev
 rulmuko-zermari-kervdani.pages.dev
 rulmuko-zuldoro-kervkari.pages.dev
 rulmuko-zulvani-dazkelo.pages.dev
@@ -924020,6 +924065,7 @@ sevvviicesss.weebly.com
 sevyn5.seven5pr2y.ru
 sevywe.org
 sew-3zkhbs-w0r-s1n4-3kou3.pages.dev
+sew.draw-whatsapp-8.com.cn
 sew.mmm.page
 sew.zowyzyi62.ru
 sew237.click
@@ -980436,6 +980482,7 @@ supplyreef.joksserver.in.net
 supplyservicerequest.com
 supplyvau.fixionmunici9al.lat
 suppmbt007.com
+suppmoneey.serv00.net
 suppmybigcatel.com
 suppo-mpsitalia.com
 suppo.ddns.net
@@ -1018247,6 +1018294,7 @@ tina.gautengsound.co.za
 tina.matthyns.click
 tinaajmire.github.io
 tinabopper6.000webhostapp.com
+tinaethorpe.pages.dev
 tinahomecare.com
 tinahomedesigns.com
 tinaiewridg.xyz
@@ -1023290,6 +1023338,7 @@ too-beast.i1ka.in
 too-decorating.gl.at.ply.gg
 too-get-review.replit.app
 too-jcb.serveirc.com
+too-lola-408.rehost.page
 too-telstrawebsmailsplusinc.weebly.com
 too.sjyj1.ru
 too.st
@@ -1046547,6 +1046596,7 @@ unffdd.cc
 unfill.top
 unfinancial.info
 unfinisheddimgreypress--yoyulianstrai.repl.co
+unfinishedphantom.netlify.app
 unfinishedvariableblog.1bankidinamcede.repl.co
 unfinishedwellmadetrialsoftware.sagedental.repl.co
 unfirdvnmailselfserviceesappstealthfolder738.ubpages.com
@@ -1049701,6 +1049751,7 @@ update-infos.mena-hosting.nl
 update-irs.x24hr.com
 update-irsgovernment.com
 update-isp.com
+update-jet.vercel.app
 update-js.com
 update-kaspersky.workers.dev
 update-kundenservice.online
@@ -1053848,6 +1053899,7 @@ us-clio.com
 us-cloud-ledgeer-live.pages.dev
 us-cne-bese-walt-extns.pages.dev
 us-coin-base.weebly.com
+us-coinbase-pro-login.gitbook.io
 us-coinbase-pro.webflow.io
 us-coinbase.cc
 us-coinbase.club
@@ -1073726,6 +1073778,7 @@ velkari-dazvuko-rulmelo.pages.dev
 velkari-dorkelo-mavzelo.pages.dev
 velkari-kavdelo-zermuko.pages.dev
 velkari-kavdoro-zavmari.pages.dev
+velkari-kervmuko-zavzelo.pages.dev
 velkari-kervzelo-zulmari.pages.dev
 velkari-mavdoro-rulzani.pages.dev
 velkari-rulvani-zermelo.pages.dev
@@ -1087822,6 +1087875,7 @@ vmi3826588.contaboserver.net
 vmi3831957.contaboserver.net
 vmi3843083.contaboserver.net
 vmi3863017.contaboserver.net
+vmi3863711.contaboserver.net
 vmi3863786.contaboserver.net
 vmi3863863.contaboserver.net
 vmi392080.contaboserver.net
@@ -1110544,6 +1110598,7 @@ whatsapp-clone-fs.vercel.app
 whatsapp-clone-gamma-coral.vercel.app
 whatsapp-clone-manoj554.vercel.app
 whatsapp-clone-new.vercel.app
+whatsapp-clone-pathik.vercel.app
 whatsapp-clone-peach-nine.vercel.app
 whatsapp-clone-ss.vercel.app
 whatsapp-clone-steel.vercel.app
@@ -1112082,6 +1112137,7 @@ whatsapps88.duckdns.org
 whatsapps9.duckdns.org
 whatsapps91.duckdns.org
 whatsappsangee.duckdns.org
+whatsappsayadisinii.blogspot.com
 whatsappsdv.com
 whatsappsec.com
 whatsappseleb9.ga
@@ -1150440,6 +1150496,7 @@ zavluko-mavdoro-velkari.pages.dev
 zavluko-mavzari-kelmoro.pages.dev
 zavluko-ravmari-kelmelo-bzu.pages.dev
 zavluko-velkari-ruldani.pages.dev
+zavluko-zermari-kavdani.pages.dev
 zavlumo-dorkelo-mavkavi.pages.dev
 zavlumo-dorkelo-ravzari.pages.dev
 zavluno-mpt-fexqari-h8d4me75.pages.dev
@@ -1150447,6 +1150504,7 @@ zavmari-kavdani-mavzelo.pages.dev
 zavmari-kelmuko-dorkani-cu.pages.dev
 zavmari-kervzani-dazlori.pages.dev
 zavmari-kervzelo-dazlori.pages.dev
+zavmelo-dazkari-ruldani.pages.dev
 zavmelo-kavzari-rulmuko-cu.pages.dev
 zavmelo-kervzani-ruldumo.pages.dev
 zavmelo-kxt-lenqumi-r8t2fw65.pages.dev
@@ -1151971,6 +1152029,7 @@ zermari-davkelo-mavzuko.pages.dev
 zermari-dazkavi-kervlori.pages.dev
 zermari-dazlori-kavvori.pages.dev
 zermari-dazvani-zulmero.pages.dev
+zermari-dorkelo-mavzuko.pages.dev
 zermari-dorkelo-velzani.pages.dev
 zermari-dorkelo-zavvori.pages.dev
 zermari-kavdumo-velzani-cu.pages.dev
@@ -1151995,6 +1152054,7 @@ zermavi-kavlori-muzkelo.pages.dev
 zermavi-kelmoro-dazvuko.pages.dev
 zermavi-kulmero-ravkelo.pages.dev
 zermavi-vazkumo-rulzari.pages.dev
+zermdoro-mavlori-velkuko.pages.dev
 zermebremet.firebaseapp.com
 zermebremet.web.app
 zermelo-davkori-mavzuko.pages.dev
@@ -1152012,6 +1152072,7 @@ zermelo-mavdari-ravzuko-cu.pages.dev
 zermelo-mavkari-cu12.pages.dev
 zermelo-mavkari-velzuko.pages.dev
 zermelo-mavkavi-dazvani.pages.dev
+zermelo-mavlori-dazvani.pages.dev
 zermelo-mpt-borqavi-p1h7me63.pages.dev
 zermelo-mpt-falquro-r7d8ka42.pages.dev
 zermelo-mpt-qafzuni-h6d4me72.pages.dev
@@ -1152028,6 +1152089,8 @@ zermuko-dazvani-velkari.pages.dev
 zermuko-dazvani-zavlori.pages.dev
 zermuko-dazvori-kavlani.pages.dev
 zermuko-dorkavi-ravlori.pages.dev
+zermuko-kavdani-rulmelo.pages.dev
+zermuko-kavdoro-dazvani.pages.dev
 zermuko-kavkari-velzari.pages.dev
 zermuko-kavlani-veldari.pages.dev
 zermuko-kavlori-davzani.pages.dev
@@ -1152035,6 +1152098,8 @@ zermuko-kavlori-mavdelo.pages.dev
 zermuko-kavzari-veldelo.pages.dev
 zermuko-kavzelo-mavdari-5n6.pages.dev
 zermuko-kavzelo-mavdari.pages.dev
+zermuko-kervzani-ruldoro.pages.dev
+zermuko-mavdani-rulmari.pages.dev
 zermuko-mavkari-kavdori.pages.dev
 zermuko-mavkari-kervzelo.pages.dev
 zermuko-mavkari-veldani.pages.dev
@@ -1156186,6 +1156251,7 @@ zulkari-kavmero-vemzani.pages.dev
 zulkari-kervdani-velmuko.pages.dev
 zulkari-mavdoro-rulmero.pages.dev
 zulkari-mavzani-ruldoro.pages.dev
+zulkari-rulmuko-zavdani.pages.dev
 zulkari-zavdoro-mavdani.pages.dev
 zulkavi-davmero-kormzelo.pages.dev
 zulkavi-kelmero-davzumo.pages.dev
@@ -1156203,6 +1156269,7 @@ zulkelo-rulmuko-kervdoro.pages.dev
 zulkelo-vazmero-kermuko.pages.dev
 zulkelo-velkari-dazvani.pages.dev
 zulkelo-velkari-kervmari.pages.dev
+zulkelo-zavdani-kervmari.pages.dev
 zulkori-davmero-lavzumo.pages.dev
 zulkori-mavzelo-ravkumo.pages.dev
 zulkumo-kazmori-ravvako.pages.dev
