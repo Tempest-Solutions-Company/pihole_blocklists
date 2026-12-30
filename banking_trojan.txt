@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Banking Trojan
-# Generated: 2026-12-30 12:10:43 UTC
-# Total domains: 12867
+# Generated: 2026-12-30 15:15:02 UTC
+# Total domains: 12869
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -3039,6 +3039,7 @@ coffeeberry.coffee
 coffeeium.xyz
 coffeetravel.online
 cognitio-group.com
+cohassetanchor.com
 cohnectips.ph
 cohnectips.ws
 cohortstudents.com
@@ -11726,6 +11727,7 @@ triviet.news
 trkitok.com
 trocken.cl
 troense-kajakklub.dk
+trojan.mint
 tron-scan.at
 tronnilk.com.cn
 tronscan-en.net

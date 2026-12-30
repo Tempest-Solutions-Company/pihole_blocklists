@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-30 12:10:43 UTC
-# Total domains: 1157904
+# Generated: 2026-12-30 15:15:02 UTC
+# Total domains: 1157906
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -282999,6 +282999,7 @@ cogztoriassecret.vu
 coh-contact.com
 coh0pz.mylp.kz
 coh2koenigstiger.xxlcp.de
+cohassetanchor.com
 cohdc.systemupdates.org
 cohdrqebid.duckdns.org
 cohen-yaniv.co.il
@@ -1032561,6 +1032562,7 @@ trojan-bot.com
 trojan-bot.info
 trojan-bot.ink
 trojan-bot.io
+trojan.mint
 trojanbot-app.com
 trojanconstructiongroup.ae
 trojanonsolbot.com
