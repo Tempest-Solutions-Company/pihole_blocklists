@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-30 00:52:03 UTC
-# Total domains: 1157729
+# Generated: 2026-12-30 03:05:02 UTC
+# Total domains: 1157741
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -306628,6 +306628,7 @@ cpuprosmgr.radio-technic.lat
 cpuprosmgr.technodesupply.pics
 cpuviterbotuscia.it
 cpuwgon.cn
+cpuz.online
 cpv.edu.vn
 cpv.topinviral.com
 cpv6mgwwp2kyhju3ttez.lspower.xyz
@@ -311421,6 +311422,7 @@ crystal-cliff-tire.glitch.me
 crystal-cure.com
 crystal-cyber-softball.glitch.me
 crystal-destiny-raver.glitch.me
+crystal-diskinfo.net
 crystal-dolphin-g57ktb.mystrikingly.com
 crystal-f1q.pages.dev
 crystal-ferret-q6137p.mystrikingly.com
@@ -357093,6 +357095,7 @@ download-onedrive.com
 download-pc-app.com
 download-personal-and-business-secured-documents.d1oqr5gszc9ygv.amplifyapp.com
 download-project-shared.base-shared.workers.dev
+download-putty.org
 download-secured-and-verified-documents.d1a4br6tlyolmf.amplifyapp.com
 download-servers.com
 download-sharepointfiles1.standard.us-east-1.oortech.com
@@ -357339,6 +357342,8 @@ downloadpajak.cc
 downloadpay.pp.ru
 downloadpc.in
 downloadpdf.superweb.ws
+downloadputty.io
+downloadputty.net
 downloads-app-pc.com
 downloads-app.com
 downloads-apps-windows.com
@@ -437215,6 +437220,7 @@ forticlient-for-mac.com
 forticlient-vpn.org
 forticlient.ca
 forticlient.gr
+forticlient.io
 forticlient.no
 fortificar.net
 fortifiedtrezornetwork.gitbook.io
@@ -504443,6 +504449,7 @@ hibiki-tsuwano.jp
 hibikism.com
 hibiscusflabby.com
 hibiscuswellness.xyz
+hibit-uninstaller.com
 hibitech.com
 hibmarket.help
 hibms-hyogo.co.jp
@@ -757293,6 +757300,7 @@ occoyasgeqgcywgo.xyz
 occsgaosgocoqoie.xyz
 occsgymeockukuio.xyz
 occsw.agency
+occt.dev
 occulinx.com
 occulll-btttt.weeblysite.com
 occultzone.in
@@ -1050188,6 +1050196,8 @@ updatebillinginfo-myo2.com
 updatebillinginfo-mypo.com
 updatebillingsupport.info
 updatebillingteam.hostenko.net
+updateblocker.io
+updateblocker.org
 updatebrimo-terbaru.com
 updatebrimo-terkini.com
 updatebrowser.org
@@ -1074638,6 +1074648,7 @@ vento.deep5tone.ru
 vento4.enra8evue7k.ru
 vento5.skyf1ame.ru
 ventodejeri.com
+ventoy.io
 ventra-f1bc7c.ingress-earth.ewp.live
 ventra-lymos-biz-xavren-trokla.pages.dev
 ventra.lol
@@ -1115714,6 +1115725,7 @@ winluxe.net
 winly.online
 winmastersbetiran.com
 winmatpublishers.com
+winmerge.io
 winmi-machining.com
 winmin.in
 winn.infura-ipfs.io

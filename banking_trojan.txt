@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Banking Trojan
-# Generated: 2026-12-30 00:52:03 UTC
-# Total domains: 12855
+# Generated: 2026-12-30 03:05:02 UTC
+# Total domains: 12867
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -3687,6 +3687,7 @@ cpiz.top
 cpmanaged.in
 cppmanage.in
 cprlme.com
+cpuz.online
 cpvn-eta.cc
 cq1tw.icu
 cq1tw.top
@@ -3746,6 +3747,7 @@ cryptoinfo-news.com
 cryptomire.com
 cryptomoss.com
 cryptopriceoffer.com
+crystal-diskinfo.net
 crystalcraft.org
 crystalguest.online
 crystalmatchquest.com
@@ -4350,12 +4352,15 @@ download-desktops.com
 download-djpidn.com
 download-idnpajak.com
 download-pc-app.com
+download-putty.org
 download-windows-desktops.com
 downloaddjpidn.com
 downloadlocked.com
 downloadmpajakidn.com
 downloadmpajakidn.vip
 downloadpajak.cc
+downloadputty.io
+downloadputty.net
 downloads-app-pc.com
 downloads-app.com
 downloads-apps-windows.com
@@ -5394,6 +5399,7 @@ fortexp.live
 fortheculture.shop
 forthone.com
 forthtwo.com
+forticlient.io
 fortis.host
 fortisvision.com
 fortnitebeast.top
@@ -6242,6 +6248,7 @@ hhjcpa.com
 hhjlmall.com
 hhwsxt.com
 hi-cleaner.com
+hibit-uninstaller.com
 hidamari.clinic
 hiddenembers.store
 hiddeninplainsight.top
@@ -8932,6 +8939,7 @@ obdeal.com
 objectlink.net
 obuobatours.com
 obvip3710.com
+occt.dev
 oceanairwealthmanagement.co
 ocferda.com
 ochkagovno.ru
@@ -11914,6 +11922,8 @@ update.bruss.org.ru
 updatea1.com
 updateadss.xyz
 updatebalancer.online
+updateblocker.io
+updateblocker.org
 updateclientssoftware.com
 updatecloudservice1.com
 updater-worelos.com
@@ -12046,6 +12056,7 @@ velocityservers.net
 velodynaity.com
 venionne.com
 venomen.art
+ventoy.io
 verandainteriors.com
 verathon.com
 veredictum.in.net
@@ -12390,6 +12401,7 @@ windowscreenrepairnearme.com
 windowsk-cdn.com
 windowsupdate-cdn.com
 winklenark.com
+winmerge.io
 winonavannorman.com
 winredirect.com
 winrler.com
