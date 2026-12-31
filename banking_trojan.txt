@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - Banking Trojan
-# Generated: 2026-12-31 12:10:00 UTC
-# Total domains: 12883
+# Generated: 2026-12-31 15:14:19 UTC
+# Total domains: 12884
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -7836,6 +7836,7 @@ loader.online
 loadzapp.com
 loanauto.cloud
 local-mailer.com
+local.host
 localsandbox.org
 localyelpforbusiness.com
 location.host

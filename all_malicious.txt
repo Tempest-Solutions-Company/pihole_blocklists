@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2026-12-31 12:10:00 UTC
-# Total domains: 1158092
+# Generated: 2026-12-31 15:14:19 UTC
+# Total domains: 1158093
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -626491,6 +626491,7 @@ local-update.com
 local-view.case.opencentralto.ahveasi.com
 local.ctficca.cn
 local.ffa.odessa.ua
+local.host
 local.inner.website
 local.movies.wang
 local.pl
