@@ -12,7 +12,7 @@ If these blocklists help protect your network, consider supporting the developer
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J3J31HZAUU)
 
-**Last Updated:** 2027-01-01 12:09:52 UTC
+**Last Updated:** 2027-01-01 15:14:47 UTC
 
 ## 📊 Performance Statistics
 
