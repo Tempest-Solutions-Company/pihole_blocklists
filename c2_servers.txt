@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - C2 Servers
-# Generated: 2027-01-02 03:05:01 UTC
-# Total domains: 131073
+# Generated: 2027-01-02 09:09:48 UTC
+# Total domains: 131176
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -42,6 +42,7 @@
 000mobile.top
 000webhost.in
 001-somatropin-help-men.online
+0011.py
 0011010.1.vg
 00120012.net
 001262b.com
@@ -140,6 +141,7 @@
 0101businessplathenoreplyforinshome2025.com
 01020.gdn
 011-somatropin-help-men.online
+0111.py
 011147.com
 0115hair.online
 01187922.com
@@ -161,6 +163,7 @@
 015-somatropin-help-men.online
 015171.com
 015371.com
+0157.py
 015bj63k.parspoker90.com
 016-somatropin-help-men.online
 01656.mobi
@@ -213,6 +216,7 @@
 02054.co
 02055.co
 02058.co
+0207.py
 020mg.com
 020tp.site
 021networks.com
@@ -247,6 +251,7 @@
 025083.loan
 025086.pink
 025089.pink
+0256.py
 02616secureserver.com
 027232.com
 02756.shop
@@ -317,6 +322,7 @@
 035599.me
 0356225.com
 0357job.com.cn
+0359.py
 0359e.com
 036601.com
 03671.net
@@ -359,6 +365,8 @@
 041893.com
 042.cyou
 04230.one
+0427.py
+0428.py
 042828.co
 042box.com
 042newpanel.tk
@@ -400,6 +408,7 @@
 04tol777.com
 04ue33gt.truenarrator.com
 05.c70ye.ru
+0504.py
 05055357.com
 0506w.sbs
 050719.xyz
@@ -419,6 +428,7 @@
 0531changan.com
 05356666080.cn
 0537sms.cn
+0538.py
 0539zf.com
 053gg.com
 053hp.sbs
@@ -466,6 +476,7 @@
 061.u521483.ru
 0615.9e466.ru
 0615.i733643.ru
+0618.py
 062021.me
 062538.bid
 0632.club
@@ -508,6 +519,7 @@
 0724jobs.site
 072913.com
 072t2.sbs
+0733.py
 07338.mobi
 073qv.sbs
 07484.one
@@ -1483,8 +1495,10 @@
 123tuwaga.xyz
 123vao.net
 123vee.vip
+1241.py
 1242596587app.com
 1243423234.com
+1246.py
 1246hu.com
 124merton.com
 124oppott.com
@@ -1590,7 +1604,9 @@
 133oppott.com
 134.116.205.35.bc.googleusercontent.com
 134.229.189.35.bc.googleusercontent.com
+1342.py
 134oppott.com
+1352.py
 13586721moon.1a2e6.ru
 135oppott.com
 135y.clearb1te.ru
@@ -1723,7 +1739,10 @@
 161-35-173-98.sslip.io
 1629bqt9p34elwv.top
 163.4sa.info
+1630.py
+1631.py
 164-90-169-184.cprapid.com
+1642.py
 1665s.saffronjet.ru
 166bet.com.br
 168-yes-milan.games
@@ -1784,6 +1803,7 @@
 180264.30u241207.ru
 180264.8d9691.ru
 180264.i554000.ru
+1806.py
 18075.xyz
 180deg.net
 181.ip.gl.ply.gg
@@ -1810,14 +1830,19 @@
 19.nmys-4.ru
 19.tcp.cpolar.top
 1904objective.workers.dev
+1907.py
 1911.oss
+1912.py
 1913financial.com
+1915.py
 191blue.workers.dev
 1926.165-227-83-163.site
 193-233-126-53.sslip.io
 193-233-82-248.sslip.io
 193.255.232.35.bc.googleusercontent.com
+1934.py
 1936amethyst.workers.dev
+1949.py
 19522.com
 195482902.ga
 19599993333.com
@@ -2327,6 +2352,7 @@
 21072206.su
 210main.com
 211.ip.gl.ply.gg
+2113.py
 211aiyx.com
 212.ip.gl.ply.gg
 21205.net
@@ -2336,6 +2362,10 @@
 213-165-245-144.cprapid.com
 213-180-203-5.spider.yandex.com
 213.218.95.34.bc.googleusercontent.com
+2137.py
+2140.py
+2143.py
+2151.py
 2152761d.langcdn.top
 21581.com
 2169tae0hhtd6.net
@@ -2370,6 +2400,8 @@
 223.ip.gl.ply.gg
 22312mandayyyyyreymcuxe.duckdns.org
 224.ip.gl.ply.gg
+2253.py
+2258.py
 226c6tcnujin1.app
 227.73.178.34.bc.googleusercontent.com
 22754.ant1er5noos.ru
@@ -2391,12 +2423,17 @@
 22y456.com
 23.heronturm.ru
 2301amarilloa.kozow.com
+2308.py
 230shaky.workers.dev
 23121232.com
+2315.py
 2343medieval.workers.dev
 23445778889.com
 23452246.com
+2347.py
 2349isabelle.workers.dev
+2351.py
+2353.py
 2356.email
 23568fdq.mosbatsms.ir
 2365222444.com
@@ -8083,6 +8120,7 @@ admin.nytk.ru
 admin.ozi.vn
 admin.perfectcircles.com.au
 admin.poly-english.id
+admin.py
 admin.sextop1.cafe
 admin.tamiltotamil.com
 admin.topsite.one
@@ -13329,6 +13367,7 @@ apposx.com
 appovault.com
 apprank.one
 appreciatedapp.com
+approval.py
 approvalengenharia.com.br
 approvalrequest-api.com
 approvecommand.com
@@ -13341,6 +13380,7 @@ apps-microsoft.com
 apps-microsoft.pro
 apps.apple.org
 apps.dmg-tech.com
+apps.py
 apps2media.com
 apps4ipad.ru
 appservice-platform.net
@@ -14306,6 +14346,7 @@ asfresolutions.com
 asftmagy.cfd
 asfvvhh.tumarketexpress.com
 asgasg.duckdns.org
+asgi.py
 asgkemcieiackuqk.xyz
 asgkogguuwqeswae.xyz
 asgmmoacqememywg.xyz
@@ -14758,6 +14799,7 @@ at.hmvu4.ru
 at.hu-7e.ru
 at.khhu8.ru
 at.p2-om.ru
+at.py
 at.ra-9x.ru
 at.s4-ti.ru
 at.skym0tion.ru
@@ -15391,6 +15433,7 @@ auth.messager.my
 auth.mstoresabotaniud.site
 auth.newmmaintenanhomes.online
 auth.predatordeuce.cc
+auth.py
 auth.ricountyassoc.store
 auth.snickers.lol
 auth.unnerpectinreword.us
@@ -16737,6 +16780,7 @@ backend.sextop1.cafe
 backend.thetalentgivenus.com
 backend.zyde.org
 backendkitchen.com
+backends.py
 backerweb03.com
 backesmotors.com.br
 backfromthebrink.com
@@ -20848,6 +20892,7 @@ bolyqyru.workers.dev
 bom.fazvende.com.br
 bom.jangkarsm188.top
 bom.psgiran.news
+bom.py
 bom.tristans-tea.com
 bomadental.com.br
 bomaylaliaw.m-u88.com
@@ -20862,6 +20907,7 @@ bomgostolocacoes.com.br
 bomhutchankhongorion.com
 bominagroups.com
 bommgrest.ru
+boms.py
 bomsolutions.ch
 bomurily.workers.dev
 bomyhego.workers.dev
@@ -24532,6 +24578,7 @@ casavacanzeipini.it
 casavelascilla.it
 casavidacajuru.com.br
 casavilladibriano.it
+cascade.py
 cascadechristmas.com
 cascaderesto.com
 cascinadalpozzo.it
@@ -25779,6 +25826,7 @@ changeitupchangemanagement.com
 changeitupchangemanagement.com.au
 changenovvv.cfd
 changenow.cc
+changes.py
 changethefrequency.today
 changeup.com.br
 changingcanoes.us.com
@@ -27236,6 +27284,7 @@ class-rouge.gl.at.ply.gg
 class.danskebnkonline.com
 class9.pk
 classes-massachusetts.gl.at.ply.gg
+classes.py
 classgum.com
 classic-car-cuxhaven.de
 classic-dave.gl.at.ply.gg
@@ -28885,6 +28934,7 @@ confidence.itecnifar.pt
 config.cove-post.xyz
 config.hubdisplay.lol
 configservermu.net
+configuration.py
 configure.visionsflorida.com
 confiorella.it
 confirm-guest45674332.com
@@ -28995,6 +29045,7 @@ conseils-maison.pro
 conseilsst.com
 consengautomacao.com
 consensys.world
+consent.py
 conservationcompass.org
 conservationlab.jp
 conservationpulse.com
@@ -29024,6 +29075,7 @@ consorziopentaform.com
 conspace.org
 constable.green
 constantiashul.co.za
+constants.py
 constela.mx
 constkj.shop
 construccionescrisvi.es
@@ -30852,6 +30904,7 @@ curiousseagullstudio.co.uk
 curl.wir2.ru
 curly7588.workers.dev
 curol.run
+currency.py
 current-installations.com
 current-news-alerts.com
 current99.com
@@ -32814,6 +32867,7 @@ deconstructionera.com
 deconsultinc.uni.me
 decoraconpapelpintado.com
 decorare-blumen.de
+decorators.py
 decoravix.com
 decorcom.ddnsguru.com
 decorelarinteriores.com
@@ -34075,6 +34129,7 @@ dif.loloxsm188.top
 diferreirabarbershop.com.br
 different-ncaa.gl.at.ply.gg
 different-walt.gl.at.ply.gg
+diffs.py
 diffuseddesign.com
 difinese.workers.dev
 dig-circling.digital
@@ -34428,6 +34483,7 @@ disnotavalidmeantocommunicatemkidlydothe.duckdns.org
 disorientbreak.digital
 disp-graphics.com
 dispensaserrande.it
+display.py
 dispromon.com
 disputesresolution.co.uk
 disrespectsentim.digital
@@ -35751,6 +35807,7 @@ draft23.duckdns.org
 draft247.redirectme.net
 draftfun.mixruby.life
 draftingforfunandprofit.com
+drafts.py
 draftx.live
 draget.nu
 draggjj.sbs
@@ -37824,6 +37881,7 @@ edithalonso.com
 edithblanquet.fr
 edithsrl.com
 editing-hub.com
+editing.py
 edition-pulled.gl.at.ply.gg
 editions-canaima.com
 editions-degive.com
@@ -37835,6 +37893,7 @@ editor-okay.gl.at.ply.gg
 editoracespe.com.br
 editorfxmedia.com
 editorialsumma.com
+edits.py
 edixil2z.healthfoodzone.com
 edj.hjg.temporary.site
 edkrtky.eng-usa-echoxen.com
@@ -40521,6 +40580,7 @@ error.ydns.eu
 error404band.de
 errorbudget.co.uk
 errorr.org
+errors.py
 errxxcnl.gamee.bet
 ers.logyvai.ru
 ersa-consulting.fr
@@ -43748,6 +43808,7 @@ field.wild5ky.ru
 field0.fa-1-cbrea-5-t.ru
 field1.law-5-andw-1-ch.ru
 fieldblue.logocravings.com
+fields.py
 fieldsign.jp
 fieldstablegradient.bond
 fieldtripz.com
@@ -44508,6 +44569,7 @@ flacca.usa.cc
 fladiw.asia
 flaempriarnnois.space
 flag-project.uk
+flags.py
 flagship.hospital
 flagstarbank.co.com
 flagtrusts.com
@@ -45376,6 +45438,7 @@ formkjk.top
 formonstore.com
 formpacplasticsaust.com.au
 formreba.qeniral8.surf
+forms.py
 formsporfitness.com
 formulaconsultoria.com.br
 formuladaprostatasaudavel.online
@@ -53580,6 +53643,7 @@ he62g.lightb0x.ru
 heachang.com
 header.do
 header.flavorroute.cc
+headers.py
 headfuzz.de
 headge.de
 headlock.ru
@@ -53869,6 +53933,7 @@ helpdesk1026.com
 helpdesk1509.com
 helper.zulipchat.com
 helperbots.ai
+helpers.py
 helpfundme.site
 helpgames.com.br
 helpgrandparents.org
@@ -56836,6 +56901,7 @@ id.newmmaintenanhomes.online
 id.nxno7.ru
 id.nyfc.ru
 id.othersepoxfrontier-win.cloud
+id.py
 id.qq1x.org
 id.qvik5.ru
 id.rootvk.messager.my
@@ -57559,6 +57625,7 @@ image-id9438372.click
 image-mesh.xamir9el.lat
 image.duzhk2s1ob.ru
 image.flash.cn.com
+image.py
 image.sh
 imagederm.com
 imagedraw.mav2lirex.lat
@@ -57778,6 +57845,7 @@ impm.upel.edu.ve
 importdeep.sprutte5t.lat
 importdoortodoor.id
 importhd.cyou
+imports.py
 impossibie.finance
 imprasystems.co.uk
 impredilcomo.com
@@ -58219,6 +58287,7 @@ inipokertop.com
 inisiar.com
 initcomplv.ma
 initia.co
+initial.py
 initiativefinance.ng
 initiativkreis-nordstadt.de
 initiumventures.com
@@ -68664,6 +68733,7 @@ link.kunstsignal.com
 link.linkrunops.pics
 link.picket-warp.ru
 link.prediksibulan.live
+link.py
 link.stillcreek.lol
 link.windm1nd.ru
 link123slot.com
@@ -69379,6 +69449,7 @@ log.afghankabobgrill.com
 log.dogepay.info
 log.livesquare.uk.com
 log.neonhq.xyz
+log.py
 log.systemlogicops.pics
 log.v-panel.asia
 log32-normal.capcutdev.com
@@ -73580,6 +73651,7 @@ mcnola.it
 mcoinners.com
 mcolichiophotography.com
 mcp.jk3y7.ru
+mcp.py
 mcpe64.ru
 mcpeekhorses.com
 mcq.assamschool.in
@@ -76270,6 +76342,7 @@ modeldent.it
 modelleriaara.com
 modelo.gbdkdesign.com.br
 modelprefabrik.com
+models.py
 modenvero.com
 modernanchorengine.com
 modernbisrv.com
@@ -76879,6 +76952,7 @@ morbom05.top
 mordemsanat.com.tr
 mordoxyz.ru
 more-forever.com
+more.py
 more4u.be
 morebiobags.co.uk
 morebitc.tk
@@ -80227,6 +80301,7 @@ newzmedia.xyz
 nex-chain.top
 nexahub.lat
 nexalgum.com.br
+nexar.py
 nexel-drive.com
 nexengr.bzs.su
 nexfinance.vip
@@ -82049,6 +82124,7 @@ num.xyz
 numald.com
 numanic.com
 numastream.com
+number.py
 numberoneautoparts.com
 numberonechinesekitchen.com
 numberpold.com
@@ -82646,6 +82722,7 @@ oaszasktktaktl.com
 oatcakobuw.top
 oatrafoateeve.com
 oauth.1web4all.net
+oauth.py
 oauthapp.net
 oavxdiz.bet1xboro.bet
 oay019z6.1xfa.bio
@@ -84658,6 +84735,7 @@ optimumfitness.hu
 optimusloom.com
 optinet-dresden.de
 options-docs.avisplus.io
+options.py
 optipix.ca
 optiplax.us
 optipureresearch.com
@@ -84864,6 +84942,7 @@ orderlystores.com
 orderofthebear.club
 orderprocessingsuffering.name
 orderre.shop
+orders.py
 ordersub-versive.wiki
 ordertacosdoncuco.com
 orderwagarilla.com
@@ -86647,6 +86726,7 @@ part-time-job-14534.bond
 part.ru.com
 partage-ta-difference.org
 partakbrick.ir
+partchangehistory.py
 partelance.org
 partesparacompresor.com
 partforming.com
@@ -86670,6 +86750,7 @@ partnerwithuss.ru
 parts-almost.gl.at.ply.gg
 parts-quite.gl.at.ply.gg
 parts-ways.gl.at.ply.gg
+parts.py
 party-sale.online
 partyartsok.hu
 partyboxlovely.com
@@ -87519,6 +87600,7 @@ permatec.ch
 permettre8574-revenons781-review.lovable.app
 permewick.com
 permis.sn
+permissions.py
 permutofin.com
 peroccoalimentos.kbral.com.br
 peropanel.xyz
@@ -90499,6 +90581,7 @@ processing-mongolia.gl.at.ply.gg
 processing-salem.gl.at.ply.gg
 processingfile.com
 processingrealise.com
+processors.py
 prochr.top
 prock-prock.at
 proclean-ci.com
@@ -90938,6 +91021,7 @@ providence.nutorus.com
 providence.onl
 providencehomes.com.au
 providencemedsupply.com
+provider.py
 providercommunications.com.au
 proviel.ch
 proviewhomeinspections.com
@@ -93245,6 +93329,7 @@ quantelgptv7.net
 quantent.in
 quantica.pro
 quantioglobal.net
+quantity.py
 quantivaglobal.net
 quantix-finance.pro
 quantizedcontroller.cloud-ip.cc
@@ -93369,6 +93454,7 @@ querahinor.xyz
 quercanv.pav9mirel.lat
 querem.supremepaintingandrestoration.com
 querenhapuque.com.br
+queries.py
 query.infide1d0wn.ru
 quesosgalindo.com
 quest-22.com
@@ -95358,6 +95444,7 @@ refabricated-homes-22120.bond
 refaccionariavertiz.club
 refayn.be8ref7ain.ru
 refco.mx
+reference.py
 references.c3pluriel.fr
 referendum-iran.org
 referral-casino.best
@@ -97273,6 +97360,7 @@ rolandsjoinery.com
 rolandypo98.life
 rolas.de
 role.com.tw
+role.py
 rolems.com
 roles-38825.portmap.host
 roles-40374.portmap.host
@@ -100196,6 +100284,7 @@ scootelaru.com
 scootermania.com.br
 scootr.com
 scope-quest.com
+scope.py
 scope5.he8em0nfated.ru
 scopebusinessnews.com
 scopemortgage.com
@@ -101240,6 +101329,7 @@ server.geeksquadrenew.com
 server.grupovirtualizate.com
 server.ngo
 server.plusloinart.org
+server.py
 server.schoolofhealthcare.co.uk
 server.tikmaps.com
 server.traumvillen.de.com
@@ -101461,6 +101551,7 @@ setthasiriserithai.com
 settimanalediocesidicomo.it
 setting.cc
 settings-4av.pages.dev
+settings.py
 settingss.pages.dev
 settingwallets.xyz
 settipet.com
@@ -105111,9 +105202,11 @@ soup-tone.pro
 soupart.ch
 sourc3.onyxquelle.ru
 source-gtk.gl.at.ply.gg
+source.py
 sourcedo.com
 sourceforgemediastream.com
 sourcepower-eg.com
+sourcing.py
 sourcingallproductsworldwide.duckdns.org
 sourjpa.beer
 sousaedomingos.agencialegalads.com
@@ -108947,6 +109040,7 @@ synergytms.com
 synergywithiram.com
 synex-soft.com
 synnersys.com
+synopsis.py
 synovusbank.co.com
 synptigen.com
 synrxvtd.forum
@@ -111079,6 +111173,7 @@ testnovin9.ir
 testoblend.net
 testpanel.sytes.net
 testr6server.myjino.ru
+tests.py
 testseriesbymadhavi.in.net
 testserver.de.ht
 testserver.sensometer.aqualinkbd.com
@@ -112926,6 +113021,7 @@ tofyjoi0.ru
 toganetworks.com
 togelonlinegames.com
 togelsingaporeonline.com
+together.py
 togethers.tv
 toggle.aut0ns2ving.ru
 togibets.com
@@ -112947,6 +113043,7 @@ tokaritokloiuer.com
 toke.paneltesla.net
 token-ihk-cdn.click
 token.dou5etossin8.ru
+token.py
 token2049.promo
 tokenairdrop.claims
 tokencheck.site
@@ -116163,6 +116260,7 @@ ui-collab.land
 ui-portal.mekebibsolomonlaw.com
 ui.aidexcel.co.uk
 ui.dua1i5mmuksun.ru
+ui.py
 ui.qu1ck.ru
 ui.rk-8-y-6.ru
 ui.tweethost.com
@@ -117248,6 +117346,7 @@ url8uzxf.bi8otz1on.ru
 urlaubsdomizil-binz.de
 urlink.site
 urlriux.8kwins.com
+urls.py
 urmazd.com
 urmomisgay34234-43734.portmap.host
 urna4utvarcbis.net16.net
@@ -117684,6 +117783,7 @@ utihslote.cfd
 util.advertising-platform.top
 utilicarrentacar.com.br
 utilityss.com
+utils.py
 utjsax.usen-pegasus.com
 utl-china.com
 utl1juep.estradaannivers.digital
@@ -119168,6 +119268,7 @@ validateinfo.cloud
 validatorgateway.veget-growing.garden
 validatoronmee.ru
 validatorpolar.vexon4al.lat
+validators.py
 validservice.cc
 valiyamainfosys.in
 valky2.rivercrest.ru
@@ -120289,6 +120390,7 @@ viewphotodrive.info
 views-lan-infant-solve.trycloudflare.com
 views-shisha.com
 views-warming.gl.at.ply.gg
+views.py
 viewshare-4a47630892e1.herokuapp.com
 viewtoconfirm.com
 viexx.com
@@ -125150,6 +125252,7 @@ wsgaqucquugosgww.xyz
 wsgasseeakeycsui.xyz
 wsgaukaekciummce.xyz
 wsgawyuoayakksme.xyz
+wsgi.py
 wsgicgsegiqikcyg.xyz
 wsgkaqeucgswcyau.xyz
 wsgogiecscyoicsc.xyz
