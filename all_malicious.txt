@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2027-01-01 22:52:09 UTC
-# Total domains: 1158289
+# Generated: 2027-01-02 00:52:31 UTC
+# Total domains: 1158368
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -23258,6 +23258,7 @@
 26372987.app
 26383188.com
 26389.top
+263918475-vx7m2q-nk5p9z-31.pages.dev
 263d7b2cf53802c.ddnsfree.com
 263rdasd.com
 263thainuierrt.cloudns.ph
@@ -31765,6 +31766,7 @@
 3alerts-billinginfo.com
 3alerts-support.co.uk
 3alerts.secure-update.info
+3aliboutrra-ui.github.io
 3alivka.com
 3alma7ara.com
 3alternative.zapto.org
@@ -32723,6 +32725,7 @@
 3j6cb.ic0n1ctrove.ru
 3j6h5owa8.top
 3j6k5l6.cc
+3j9-yqird-71zbve-xm2-i0m.pages.dev
 3ja1lafa.wusps.xyz
 3jbsfiuagf7h8aui.vercel.app
 3jc.n5ol.ru
@@ -53909,6 +53912,7 @@
 80t0mj.xyz
 80tj02.cn
 80tlyi.starforge.in.net
+80uhiy3.jimushiguang.com
 80wv9taefqfhhjsckxqtjx.we9ixzz.co
 80ycuu.vortaqen.in.net
 81-19-23-183.netw.fr
@@ -60048,6 +60052,7 @@
 99993659.com
 99997778.com
 99999-12i.pages.dev
+99999.90355599.xyz
 99999.916676882.workers.dev
 99999.xcdh.free.hr
 99999.xcdh555.xyz
@@ -96795,6 +96800,8 @@ alert-newpayee.com
 alert-newpayeeadded.com
 alert-newpayees.com
 alert-node.exhortshelk.in.net
+alert-notify-esl.cfd
+alert-notify-esl.sbs
 alert-online-protection.cc
 alert-online365-boi.info
 alert-onlineprevent.com
@@ -97139,6 +97146,8 @@ alerts-maps.com
 alerts-mntbk.serveirc.com
 alerts-mtb.servehttp.com
 alerts-new-payee.com
+alerts-notify-esl.cfd
+alerts-notify-esl.sbs
 alerts-notify-phone.us
 alerts-o2support.com
 alerts-onlinebankofamerica-us.cf
@@ -97156,6 +97165,7 @@ alerts-service-center.com.tr.ht
 alerts-verifyonline.com
 alerts-verifypayee.com
 alerts-vm.co
+alerts-warning-esl.cfd
 alerts.autonotifcations.com
 alerts.cryptofund.trade
 alerts.department.improvement.workers.dev
@@ -100890,6 +100900,7 @@ allrepair.it
 allresolutions-a.pages.dev
 allrightasset.ltd
 allrighttechnologies.com
+allrobuux.blogspot.com
 allroundcleaning.com.au
 allrounder745.github.io
 allrugbyworld.co.uk
@@ -108216,6 +108227,7 @@ amazon.fnxwny.cn
 amazon.fo13.cn
 amazon.fr-login-account-informations-backup.glbookkeepingtax.ca
 amazon.fr.studioprimersns.com
+amazon.fraserfrance.fr
 amazon.fsddjc.com
 amazon.fsghghvvkliu.com
 amazon.fvhmyjk.cn
@@ -127962,6 +127974,7 @@ app2.optimusbro.com
 app2.quiztionnaire-uk.com
 app2023.45-81-39-121.cprapid.com
 app2023ma.co.vu
+app2026luodiye1230gengxin1.bc811.com
 app21-facebook.blogspot.com
 app21368.cloudwayssites.com
 app21430.cloudwayssites.com
@@ -128426,6 +128439,7 @@ appeal-cciuj58794.vercel.app
 appeal-center-official.vercel.app
 appeal-center.help
 appeal-center.vercel.app
+appeal-center83836.bond
 appeal-check-100284875671.firebaseapp.com
 appeal-check-100284875671.web.app
 appeal-checking-109232.firebaseapp.com
@@ -134474,6 +134488,7 @@ appstalkers.com
 appstalktalkcoukappsuiteuiappmailfolderdefault05d.weebly.com
 appstart.top
 appsteamidentitypagessupport.co.vu
+appstechsto.st
 appstepcnfrm.ydns.eu
 appstepsupp.000.pe
 appstoconfirmation.myq-see.com
@@ -136185,6 +136200,7 @@ aramex.deliverystatus-qg.com
 aramex.deliverystatus-qh.com
 aramex.deliverystatus-qi.com
 aramex.deliverystatus-qo.com
+aramex.deliverystatus-qp.com
 aramex.deliverystatus-qs.com
 aramex.deliverystatus-qt.com
 aramex.deliverystatus-qu.com
@@ -136216,6 +136232,7 @@ aramex.o-track-au.com
 aramex.one
 aramex.p-track-au.com
 aramex.portal-qe.com
+aramex.portal-qw.com
 aramex.q-track-au.com
 aramex.q-tracking-au.com
 aramex.qa-track-au.com
@@ -192816,6 +192833,7 @@ beinu1985.com
 beinvincible.org
 beionfidi.pages.dev
 beipdxixcpgrblnj-dot-millinium.ey.r.appspot.com
+beiqfbu.pages.dev
 beiradorio.com.br
 beiralestudio.com.br
 beirutlitigation.com
@@ -229762,6 +229780,9 @@ buscandofertas.com
 buscandopravc.com
 buscapreco.com
 buscaprofecias.com
+buscapromo-catalogo.pages.dev
+buscapromo-paralelo.pages.dev
+buscapromo-teste.pages.dev
 buscar-05-bo.info
 buscar-aparelho.info
 buscar-app.com
@@ -255679,6 +255700,7 @@ cf.ohdmire.me
 cf.oykinf40189.workers.dev
 cf.pan.166167.xyz
 cf.poera.icu
+cf.premiumcut.cn
 cf.qinbo13235.workers.dev
 cf.realpaulwon.workers.dev
 cf.shcdn66.workers.dev
@@ -266649,6 +266671,7 @@ chuyenphat.nascoexpress.com
 chuyenphatnhanhlt.com
 chuyensaigon.com
 chuyensigiaythethao.com
+chuyentien247h.online
 chuyentiene9.com
 chuyenvandon789.com
 chuyi.pro
@@ -275828,6 +275851,7 @@ clipus2021.blogspot.li
 clipus2021.blogspot.mk
 cliput.com
 clipvale.dex9taren.in.net
+clipverify.online
 clipviet.blog
 clipviet69.my
 clipvnn.v6.navy
@@ -326680,6 +326704,7 @@ daunted-rag.000webhostapp.com
 dauphca.click
 dauqi.com
 daurem.github.io
+daurmamet1414-gif.github.io
 daurnkakaomail.com
 dausjt.secondhandparts.co.za
 dautertfwswhfznd-dot-millinium.ey.r.appspot.com
@@ -395069,6 +395094,7 @@ eventpubg-new2022.duckdns.org
 eventpubg-thegameonline.se.ke
 eventpubg-vviptmg.duckdns.org
 eventpubg.akemieg.com
+eventpubg.event-official.com
 eventpubg.got-game.org
 eventpubg.itemdb.com
 eventpubg.mobille.com331.cf
@@ -420891,6 +420917,7 @@ fdsafa.best
 fdsafr.000webhostapp.com
 fdsai.xyz
 fdsau6rtpgjdh.verification.hjdgf783d.ternalpayrpa.com
+fdsavcx.pages.dev
 fdsbu.forms.marketingsbu.com.uy
 fdsbvb4857-com.preview-domain.com
 fdschjklyhtfdko-ff8s7knj3m252248.codeanyapp.com
@@ -426701,6 +426728,7 @@ fifa.shopping
 fifa.ski
 fifa12bet.com
 fifa2018worldcup.co
+fifa20hack119.blogspot.com
 fifa22.com
 fifa555god.com
 fifa55av.com
@@ -459257,6 +459285,7 @@ getcapitalshare.com
 getcardfly.com
 getcare.pk
 getcashbackcybermonday.com
+getcashnow-danaloanpaylater.tty1.web.id
 getcashnow-danaloanpaylater.tty2.my.id
 getcentre.com
 getcfg.cloudviewtop.pics
@@ -468737,6 +468766,7 @@ gojjhhdd.top
 gojmubg-bxn-6.cf
 gojmubg-bxn-9.cf
 gojoinedchatwa9.wikaba.com
+gojoinfinitedomainex.github.io
 gojojd.weebly.com
 gojomoty.com
 gojq.theafribar.com
@@ -487592,6 +487622,7 @@ gzhanzhong.com
 gzhcn.sm188login.sbs
 gzhdnpzecm.duckdns.org
 gzhebbogkawmhdqz-dot-millinium.ey.r.appspot.com
+gzhfq04.iosyt.xyz
 gzhfsy888.com
 gzhgrvdpgk.temp.swtest.ru
 gzhhst.com
@@ -488398,6 +488429,7 @@ h4ckbyprince.github.io
 h4csltd.co.uk
 h4factor.com
 h4gm4dp7xn0hkj9wvaxjg.richardl.xyz
+h4hj8-bkk-5rr0-ef2cs-05-11-2026-aa.pages.dev
 h4idi63gxp8rah.indylatinawrds.com
 h4ilnd.5tormfoid.ru
 h4jndkufe.duckdns.org
@@ -493518,6 +493550,7 @@ hassan-ansari-code.github.io
 hassan-devo.github.io
 hassan-gamall.github.io
 hassan.atozgroup.ir
+hassan03042.github.io
 hassan2828.github.io
 hassan6077224.github.io
 hassan76878.github.io
@@ -500074,6 +500107,7 @@ help-to-lcloud.us
 help-to-page-review-violation.vercel.app
 help-to-remove.ouiweb.eu
 help-to-unlock-features-2b192c.netlify.app
+help-to-work-5g0.pages.dev
 help-tracksav.com
 help-traiharware.webflow.io
 help-traz--hardware.webflow.io
@@ -506433,6 +506467,7 @@ hiursas.com
 hiusml.ga
 hiusna-helpr.ga
 hiusop.hiusngu.download
+hiusop.minhkhangkkkk.cc
 hiusxy.braindyfender.com
 hiv-support.com
 hiv.qmsiuas.net
@@ -510762,6 +510797,7 @@ home-start-trzors.github.io
 home-start-trzr.github.io
 home-start-ttrezor-io.webflow.io
 home-start-ttrezor.github.io
+home-start-ttrezr.gitbook.io
 home-startedio-trez.zapier.app
 home-stayawek.newsmy.id
 home-style1.k2ymlirem.in.net
@@ -526841,6 +526877,7 @@ id107.business-partner-portal.com
 id1071.media-agency-manage.com
 id1075.media-agency-manage.com
 id1076.business-manage-agency.com
+id109.business-partner-portal.com
 id1090.business-manage-agency.com
 id1093.business-manage-agency.com
 id1096.business-manage-agency.com
@@ -531867,6 +531904,7 @@ illustrious-nebulous-firewall.glitch.me
 illustrious-nice-garden.glitch.me
 illustrious-pastelito-45d702.netlify.app
 illustrious-peony-447413.netlify.app
+illustrious-peony-878c91.netlify.app
 illustrious-puppy-e42518.netlify.app
 illustrious-selkie-6dc57c.netlify.app
 illustrious-wisp-78a275.netlify.app
@@ -533170,6 +533208,7 @@ img.myaccount-instagram.com
 img.nwuyn19.com
 img.org.ng
 img.ponuzayazing.com
+img.qqh365.com
 img.relais-secure.fr
 img.ringyingyunz.com
 img.s3.masterclasstonewow.com
@@ -533921,6 +533960,7 @@ impots-gouv-declaration-temporairenatile-mobil24n.prohoster.biz
 impots-gouv-finance.com
 impots-gouv-fr-dgfip.com
 impots-gouv-fr-dgfip.site
+impots-gouv-fr-remboursement.winstonbuilds.com
 impots-gouv-fr.site
 impots-gouv-france-2021.justns.ru
 impots-gouv-id55467-dca7ea.ingress-haven.ewp.live
@@ -537197,6 +537237,7 @@ industrious-sepia-enthusiasm.glitch.me
 industrious-tomato-ngvkcs.mystrikingly.com
 industrious-wheat-cotton.glitch.me
 industrioussupply.com
+industritechpatagonia.store
 industry-deals.com
 industry-ready-2125.github.io
 industry1culture.com
@@ -557774,6 +557815,7 @@ iv1esri5sjv.typeform.com
 iv1geb.cn
 iv2677.craftum.io
 iv3qymjzez.7618.francescotoro.it
+iv4na4lawifansfamily27.blogspot.com
 iv4yqohk.51f8y981ds.com
 iv576rastering.ml
 iv5sul.webwave.dev
@@ -557806,6 +557848,7 @@ ivanagusgunawa3.gq
 ivanalawaivanoffcials.blogspot.com
 ivanamonaalawi-ph.blogspot.com
 ivanamuraigacor26.blogspot.com
+ivananeangel2.blogspot.com
 ivanaofficialteamph-2026.blogspot.com
 ivanapalacehot.info
 ivanarealacount27.blogspot.com
@@ -561537,6 +561580,7 @@ jane.rogers.atozgroup.ir
 jane77-hub.github.io
 janeandjohn6381.wixsite.com
 janeas-specialties.com
+janebtenneyn.pages.dev
 janecek-art.com
 janeebreadhsy34.wixsite.com
 janeeyri.com
@@ -583301,6 +583345,7 @@ kartike1103.github.io
 kartikjoshi7.github.io
 kartikk-72.github.io
 kartikkhurana16.github.io
+kartikmishra0405.github.io
 kartiksahrawat.github.io
 kartiksales.com
 kartiksinghks2005-arch.github.io
@@ -618167,6 +618212,7 @@ lilowysu.workers.dev
 liloyacezo-6425.vercel.app
 lilplay.com
 lilpudgy14.vercel.app
+lilremzy.github.io
 lilronnie.rocks
 lilrpafrpm.ddns.net
 lilsandy.standardseoservices.com
@@ -644632,6 +644678,7 @@ maccudo.shop
 macdaniel-college.com
 macdeenestates.com
 macdokes.myjino.ru
+mace00.github.io
 maceasadq.com
 macecgroup.com
 macecxveir.icu
@@ -663552,6 +663599,7 @@ markaa.flywheelsites.com
 markabausdsz.co.vu
 markabitan.tarungdrajatsiokalama.com
 markacaubalau.gq
+markadkins.design
 markadmin.com
 markadomains.com
 markakare.com
@@ -693884,6 +693932,7 @@ mid4v2.eventzones.de
 mid5gt63.anakembok.de
 mid6gg.eventzones.de
 mid6vi.eventzones.de
+mid767.eventzones.de
 mid7hm.eventzones.de
 mid8jj.ww-event.com
 mid9fn.eventzones.de
@@ -748300,6 +748349,7 @@ noreply-inc-spotify-apps-billing-apps.codeanyapp.com
 noreply-issue-thai-matter.firebaseapp.com
 noreply-issue-thai-matter.web.app
 noreply-jbc-uptate.th0fc37.cn
+noreply-js-loabestvalerie35986.pages.dev
 noreply-mail.org
 noreply-mufg-jp.flksoe.cn
 noreply-nerepndes-338000v-adrin.codeanyapp.com
@@ -761200,6 +761250,7 @@ official-mail.com
 official-metamask.daftpage.com
 official-metamaskio-extension.webflow.io
 official-moderator-exam.com
+official-music.online
 official-ndax-auth-io.webflow.io
 official-netcoins-com-en-auth.webflow.io
 official-new-formulary-hypesquadevents.com
@@ -778002,6 +778053,7 @@ our-command92325603.click
 our-command92325605.click
 our-deepak.github.io
 our-family-photos.raynawara.com
+our-ledger-4qe.pages.dev
 our-merch.shop
 our-site-ndax.webflow.io
 our-tumor.gl.at.ply.gg
@@ -814363,6 +814415,7 @@ portal.304838.com
 portal.549231-coinbase.com
 portal.activeasphalt.workers.dev
 portal.allenknoxassociate.com
+portal.alpha-ouyi.com.cn
 portal.appmeteoraiag.com
 portal.arhamtechnology.com
 portal.artslaw.workers.dev
@@ -831459,6 +831512,7 @@ ptshopee896.blogspot.com
 ptshopee914.blogspot.com
 ptshopee949.blogspot.com
 ptshopee969.blogspot.com
+ptshopee9799.blogspot.com
 ptshopee990.blogspot.com
 ptshopeeei.blogspot.com
 ptshopeeid57.blogspot.com
@@ -844760,6 +844814,7 @@ pwellh.icu
 pwerokfgvxm.vfreky.my.id
 pwesrodo.pages.dev
 pwev0y0.poorbet.lat
+pwf50-71c-jbs9-jkbdg-18-10-2026-aa.pages.dev
 pwffood.com
 pwfirerescue.com
 pwftxxzarz.web.app
@@ -847454,6 +847509,7 @@ qdvwkdmnas.duckdns.org
 qdvx1wdht4.qwo231sdx.club
 qdvyzewsmgyuyhfagunpxleffskscotumrmo-dot-offglen.uk.r.appspot.com
 qdw.telegream.com.cn
+qdweb.dabaikf13.xyz
 qdwjavymfpwyzovtgjodhxiyia-dot-gleowayel400503.uc.r.appspot.com
 qdwvlzfjyhlwfqbb-dot-millinium.ey.r.appspot.com
 qdxggigmtzzlwkqbfzlaymwkch-dot-polished-shore-301017.uk.r.appspot.com
@@ -916593,6 +916649,7 @@ security-server-stat-l4xl.bolt.host
 security-server-stat-lo86.bolt.host
 security-server-stat-luo0.bolt.host
 security-server-stat-n9pp.bolt.host
+security-server-stat-oghv.bolt.host
 security-server-stat-p7p3.bolt.host
 security-server-stat-q75x.bolt.host
 security-server-stat-qt6o.bolt.host
@@ -930280,6 +930337,7 @@ shopee-id49.blogspot.com
 shopee-id869.blogspot.com
 shopee-id937.blogspot.com
 shopee-inc2023.blogspot.com
+shopee-indonesia-bantuan.online-resmi.my.id
 shopee-indonesia1212.blogspot.com
 shopee-indonesia2023.blogspot.com
 shopee-indonesia21.blogspot.com
@@ -953272,6 +953330,7 @@ sp28ct5-ravzelo-biz-melkuni.pages.dev
 sp28ct5-ravzilo-biz-zemkaro.pages.dev
 sp28ct5-ravzori-biz-kelmuko.pages.dev
 sp28ct5-ravzuni-biz-keldaro.pages.dev
+sp28ct5-ravzuni-biz-melkaro-9q7.pages.dev
 sp28ct5-rulmako-biz-kavzelo.pages.dev
 sp28ct5-runkelo-biz-zavmori.pages.dev
 sp28ct5-varkani-biz-melzuko.pages.dev
@@ -953729,6 +953788,7 @@ sp30ct-vadur-biz-qolix-zemur.pages.dev
 sp30ct-varek-biz-zalim-kurex.pages.dev
 sp30ct-varek-biz-zumel-korad.pages.dev
 sp30ct-varex-biz-numik-zadol.pages.dev
+sp30ct-vemik-biz-qoral-zadex.pages.dev
 sp30ct-vemix-biz-zanik-koval.pages.dev
 sp30ct-vemix-biz-zanor-kulad.pages.dev
 sp30ct-vemur-biz-qalon-zarik.pages.dev
@@ -968884,6 +968944,7 @@ steam.artusertudions.com
 steam.atim2k.top
 steam.awardsworkshop.com
 steam.awardworkshop.com
+steam.b3n.me
 steam.baina.sbs
 steam.browsercommunity.com
 steam.bywg.vip
@@ -980248,6 +980309,7 @@ super-shadow-5101.on.fleek.co
 super-shopee2021.blogspot.com
 super-shortbread-1e576c.netlify.app
 super-starburst-f65f7e.netlify.app
+super-starship-790f7f.netlify.app
 super-thai.com
 super-trackings.com
 super-treasure-agate.glitch.me
@@ -1010186,6 +1010248,8 @@ text-secure-esl.top
 text-svc.hisslytori.in.net
 text-to-be-prioritized354759.click
 text-tx.weebly.com
+text-warning-esl-org.sbs
+text-warning-esl.cfd
 text-yousogen.duckdns.org
 text.13888984805.workers.dev
 text.caferkiyak.com.tr
@@ -1017785,6 +1017849,7 @@ tikvip.asia
 tikvok.com
 tikwa-festival.de
 tikwave.site
+tikworldstore.shop
 tikws001.vip
 tikxsdkjvmdmfypeaoruzjsxtu-dot-gl9393jan.uk.r.appspot.com
 tikyuiolihjk.cc
@@ -1030000,6 +1030065,7 @@ tresderiustart.webflow.io
 tresderwallet.webflow.io
 trese-sutes.godaddysites.com
 tresenc.top
+treser-bridge-docs.gitbook.io
 treser-suite-connect.pages.dev
 treserllogin.webflow.io
 tresewelltestart.webflow.io
@@ -1030102,6 +1030168,7 @@ trewlicos.myartsonline.com
 trewo.org.usrfiles.com
 trewrwallet.webflow.io
 trews.cfd
+trewzorisoestart.gitbook.io
 trewzorserrstart.webflow.io
 trewzotrewallet.webflow.io
 trex-meta-blan-biz.pages.dev
@@ -1071120,6 +1071187,7 @@ valid-imagery-305710.oa.r.appspot.com
 valid-mail-check-redirect-to.com
 valid.marvisxoxo.st
 valid.whats-vip.com
+valid2ecu2026gob.freedev.app
 valid365identidd.fwh.is
 valid40utlook2023.zya.me
 valid4rnacional00.atsnx.com
@@ -1081145,6 +1081213,7 @@ vh1xr.ju4enpare1.ru
 vh21725.vh.net.pl
 vh21ts6c.lippoviv.us
 vh22251.vh.net.pl
+vh24375.vh.net.pl
 vh2f.darkf0x.ru
 vh3-0-3g89wvw-rncrh-1324002210.cos.ap-singapore.myqcloud.com
 vh47kmg3.nexuspatronage.digital
@@ -1084250,6 +1084319,7 @@ vinted.id653655.shop
 vinted.obligatoire.info
 vinted.order-app.me
 vinted.order-sellerform.com
+vinted.page19529.pro
 vinted.pl-oferta-9312-39123-342132-2312.sbs
 vinted.sale587.me
 vinted.sale896.help
@@ -1088489,6 +1088559,7 @@ vmi3863017.contaboserver.net
 vmi3863711.contaboserver.net
 vmi3863786.contaboserver.net
 vmi3863863.contaboserver.net
+vmi3868590.contaboserver.net
 vmi3890004.contaboserver.net
 vmi392080.contaboserver.net
 vmi397097.contaboserver.net
@@ -1098095,6 +1098166,11 @@ warning-account-disabled-4075e.web.app
 warning-account-form-submit.vercel.app
 warning-account-page.000webhostapp.com
 warning-advisory-infraction.netlify.app
+warning-alert-esl.cfd
+warning-alerts-esl-org.cfd
+warning-alerts-esl-org.sbs
+warning-alerts-esl.cfd
+warning-alerts-esl.sbs
 warning-for-violation-risk-risk.vercel.app
 warning-for-violation-two.vercel.app
 warning-gym.gl.at.ply.gg
@@ -1105197,6 +1105273,7 @@ webmall.dedicatedamazoncardurl.top
 webmall.fromamazonupdatestarting.top
 webmall.haveamazonactive.buzz
 webmall.needamazoncardprovide.top
+webmall.pmbnews.in
 webmall.presenceamazonbounce.top
 webmall.safejpamzonsecure.top
 webmall.webamazonstorecard.top
@@ -1129466,6 +1129543,7 @@ wxtrxhfmnf.duckdns.org
 wxukqhdvku.duckdns.org
 wxurahlisqbmppqss.com
 wxutbqijwcggzfewmeg.93399426.ca
+wxuvpg.en-garena.de
 wxuwbd.represent-skittish.lat
 wxv.xjl.mybluehost.me
 wxvptgnuqe.duckdns.org
@@ -1153470,6 +1153548,7 @@ zhangzihao001.xyz
 zhanshentiaozhan.com
 zhantuzs.com
 zhanylkhan.com
+zhanzhuang.gotolulu.workers.dev
 zhao-yi.com
 zhaoben.sbs
 zhaofficial.com
