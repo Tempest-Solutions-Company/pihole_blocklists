@@ -1,6 +1,6 @@
 # Pi-hole Blocklist - All Malicious
-# Generated: 2027-01-02 00:52:31 UTC
-# Total domains: 1158368
+# Generated: 2027-01-02 03:05:01 UTC
+# Total domains: 1158369
 # Source: Tempest Solutions ML Domain Collector
 # Repository: https://github.com/Tempest-Solutions-Company/pihole_blocklists
 #
@@ -274582,6 +274582,7 @@ click.to.claim-event99911.ga
 click.to.join.grub-mbryt.ml
 click.usps-ground.com
 click.vectorlabs.com
+click.web.roku.com
 click.wranglerdenver.info
 click1.ddns.net
 click1337.myveroangel.com
